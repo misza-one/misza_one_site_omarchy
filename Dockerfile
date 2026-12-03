@@ -6,6 +6,14 @@ COPY favicon.png /usr/share/nginx/html/
 COPY css/ /usr/share/nginx/html/css/
 COPY js/ /usr/share/nginx/html/js/
 COPY img/ /usr/share/nginx/html/img/
+# nginx serves /js/* and /css/* with far-future cache headers. Stamp a build-unique
+# query onto the script/link URLs so every image build gets fresh browser cache keys.
+ARG BUILD_TAG=""
+RUN TAG="${BUILD_TAG:-$(date +%Y%m%d%H%M%S)}" && \
+    sed -i -E \
+        -e "s#(src=\"js/[^\"?]+)#\1?v=${TAG}#g" \
+        -e "s#(href=\"css/[^\"?]+)#\1?v=${TAG}#g" \
+        /usr/share/nginx/html/index.html
 EXPOSE 80
 HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
     CMD wget --quiet --tries=1 --spider http://127.0.0.1/health || exit 1
