@@ -29,6 +29,16 @@
                 name: 'misza_one',
                 description: 'This site (and its predecessors)',
                 url: 'https://github.com/misza-one/misza_one'
+            },
+            {
+                name: 'pfandabholen.de',
+                description: 'Bottle-deposit collectors and givers platform',
+                url: 'https://pfandabholen.de'
+            },
+            {
+                name: 'polacynaswiecie.pl',
+                description: 'Map-based super-app for the Polish diaspora',
+                url: 'https://polacynaswiecie.pl'
             }
         ],
 
