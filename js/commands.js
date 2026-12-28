@@ -17,6 +17,7 @@
             { html: '  <span class="t-bold">help</span>            <span class="t-dim">this list</span>' },
             { html: '  <span class="t-bold">about</span>           <span class="t-dim">who i am</span>' },
             { html: '  <span class="t-bold">projects</span>        <span class="t-dim">what i build</span>' },
+            { html: '  <span class="t-bold">mods</span>            <span class="t-dim">arma reforger mods, with film</span>' },
             { html: '  <span class="t-bold">plugins</span>         <span class="t-dim">omarchy plugins</span>' },
             { html: '  <span class="t-bold">plugin</span> &lt;name&gt;    <span class="t-dim">plugin details</span>' },
             { html: '  <span class="t-bold">contact</span>         <span class="t-dim">find me online</span>' },
@@ -64,6 +65,27 @@
             ]);
         }
     });
+
+    // ------------------------------------------------------------------ mods
+
+    register('mods', function (args, ctx) {
+        const { out, esc, link } = ctx;
+        out([
+            { text: 'arma reforger mods', class: 'section' },
+            { html: '  <span class="t-dim">in development, not on the workshop yet</span>' },
+            { text: '' }
+        ]);
+        for (const m of D.mods.items) {
+            out([
+                { html: '  ' + link(D.mods.url + '#' + m.id, m.name) },
+                { html: '    <span class="t-dim">' + esc(m.description) + '</span>' }
+            ]);
+        }
+        out([
+            { text: '' },
+            { html: '  ' + link(D.mods.url, 'pictures and film: misza.one/mods') }
+        ]);
+    }, { aliases: ['arma'] });
 
     // --------------------------------------------------------------- plugins
 
@@ -289,7 +311,7 @@
     });
 
     register('ls', function (args, ctx) {
-        ctx.out([{ html: '  <span class="t-accent">about</span>  <span class="t-accent">projects</span>  <span class="t-accent">plugins</span>  <span class="t-accent">contact</span>  <span class="t-accent">themes</span>  <span class="t-accent">windows</span>' }]);
+        ctx.out([{ html: '  <span class="t-accent">about</span>  <span class="t-accent">projects</span>  <span class="t-accent">mods</span>  <span class="t-accent">plugins</span>  <span class="t-accent">contact</span>  <span class="t-accent">themes</span>  <span class="t-accent">windows</span>' }]);
     });
 
     register('exit', function (args, ctx) {

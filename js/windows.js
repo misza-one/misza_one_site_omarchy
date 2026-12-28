@@ -14,6 +14,7 @@
         { label: 'about' },
         { label: 'plugins' },
         { label: 'projects' },
+        { label: 'mods' },
         { label: 'contact' },
         { label: 'theme' },
         { label: 'split', accent: true, run: () => global.WM.split() },

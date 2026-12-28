@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Arma Reforger mods · misza.one</title>
+    <meta name="description" content="Helicopter sights, air defence, a heavy trailer and a Stream Deck that follows your vehicle: four mods for Arma Reforger, in development.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://misza.one/mods/">
+    <meta property="og:title" content="Arma Reforger mods · misza.one">
+    <meta property="og:description" content="Helicopter sights, air defence, a heavy trailer and a Stream Deck that follows your vehicle.">
+    <meta property="og:image" content="https://misza.one/img/mods/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://misza.one/mods/">
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/mods.css">
+</head>
+<body class="mods">
+    <a class="skip" href="#sight" data-t="skip">Skip to the mods</a>
+
+    <header class="bar">
+        <a class="bar-badge" href="/">misza.one</a>
+        <nav class="bar-spaces" aria-label="Mods" data-t-label="spaces">
+            <a href="#top" data-space="top">1</a>
+            <a href="#film" data-space="film">2</a>
+            <a href="#sight" data-space="sight">3</a>
+            <a href="#air-defence" data-space="air-defence">4</a>
+            <a href="#trailer" data-space="trailer">5</a>
+            <a href="#deck" data-space="deck">6</a>
+        </nav>
+        <span class="bar-spacer"></span>
+        <span class="bar-here" id="here" aria-hidden="true"></span>
+        <span class="bar-spacer"></span>
+        <label class="bar-theme">
+            <span class="unseen" data-t="theme">Theme</span>
+            <select id="theme"></select>
+        </label>
+        <div class="bar-lang" role="group" aria-label="Language">
+            <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
+            <button type="button" data-lang="de" lang="de" aria-label="Deutsch">DE</button>
+            <button type="button" data-lang="pl" lang="pl" aria-label="Polski">PL</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="space space-top" id="top" data-name="mods">
+            <img class="wallpaper" src="/img/mods/ka52-cockpit.webp" srcset="/img/mods/ka52-cockpit-1280.webp 1280w, /img/mods/ka52-cockpit.webp 2560w" sizes="100vw" width="2560" height="1418" alt="" fetchpriority="high">
+            <div class="window window-focused window-open readme">
+                <div class="window-titlebar"><span class="window-title">~/mods</span></div>
+                <div class="readme-body">
+                    <h1 data-t="h1">Arma Reforger mods</h1>
+                    <p data-t="intro">I fly helicopters in Arma Reforger and build what I miss there: sights modelled on the real ones, air defence that needs supplies, a heavy trailer to bring them, and a Stream Deck that knows what you are sitting in.</p>
+                    <ul class="list">
+                        <li><a href="#sight"><b>Miszacopter Mods</b><span data-t="sight.short">sights, radar and cockpit screens</span></a></li>
+                        <li><a href="#air-defence"><b>Air Defence Post</b><span data-t="air.short">Igla post and S-125 battery</span></a></li>
+                        <li><a href="#trailer"><b>Cargo Trailer</b><span data-t="trailer.short">M1076 with three axles</span></a></li>
+                        <li><a href="#deck"><b>Vehicle Deck</b><span data-t="deck.short">Stream Deck for every vehicle</span></a></li>
+                    </ul>
+                    <p class="quiet" data-t="state">All four are in development and not on the Workshop yet. The scenes are from the game.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="space space-film" id="film" data-name="film">
+            <figure class="window film">
+                <figcaption class="window-titlebar"><span class="window-title" data-t="film.title">One minute in the game, with sound</span></figcaption>
+                <video id="filmVideo" controls playsinline preload="none" poster="/img/mods/film.webp" width="1920" height="1080">
+                    <source src="/video/mods.webm" type='video/webm; codecs="av01.0.08M.10, opus"'>
+                    <source src="/video/mods.mp4" type="video/mp4">
+                </video>
+            </figure>
+        </section>
+
+        <section class="space space-sight" id="sight" data-name="miszacopter-mods">
+            <article class="window readme">
+                <div class="window-titlebar"><span class="window-title">~/mods/miszacopter-mods</span></div>
+                <div class="readme-body">
+                    <h2>Miszacopter Mods</h2>
+                    <p class="lead" data-t="sight.lead">Sights modelled on the real ones, radar and cockpit screens for combat helicopters.</p>
+                    <p data-t="sight.text">The sight shows where your rockets and shells will land if you fire now, with speed, nose angle, wind, terrain, buildings and trees taken into account. You see it where the real helicopter has it: on the glass of the Mi-24 and AH-1S, on the HUD of the Ka-52, in front of the eye in the AH-64D.</p>
+                    <ul>
+                        <li data-t="sight.1">Fire lock: hold the trigger, and the weapon waits until the shot would hit.</li>
+                        <li data-t="sight.2">Ka-52: radar, moving map, nose camera with thermal view, defence and systems pages on the cockpit screens.</li>
+                        <li data-t="sight.3">Pilot and gunner share the radar and their marks, and each has a target of their own.</li>
+                        <li data-t="sight.4">The gunner's cannon sets range and lead by itself.</li>
+                    </ul>
+                    <dl>
+                        <dt data-t="needs">Needs</dt><dd data-t="sight.needs">no other mod; made for the WCS helicopters</dd>
+                        <dt data-t="server">Multiplayer</dt><dd data-t="sight.server">the server has to run it</dd>
+                    </dl>
+                    <p class="quiet" data-t="sight.note">The displays follow photos, films and manuals. Where I found no source, as for the radar page, the look is my own.</p>
+                </div>
+            </article>
+            <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.screens">Ka-52: radar with marked targets, systems, nose camera</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ka52-screens.webp" width="2000" height="959" alt="" loading="lazy"></button></figure>
+            <figure class="window shot shot-b"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.mi24">Mi-24: cross and range arc on the glass</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/mi24-sight.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+            <figure class="window shot shot-c"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ah64">AH-64D: aiming cross in front of the eye</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-sight.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+            <figure class="window shot shot-d"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.gunner">Ka-52 gunner: target held by the camera</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ka52-gunner.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+        </section>
+
+        <section class="space space-air" id="air-defence" data-name="air-defence-post">
+            <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.battery">S-125 battery: launcher, radar, cabin, generator</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/s125-battery.webp" width="2000" height="1125" alt="" loading="lazy"></button></figure>
+            <article class="window readme">
+                <div class="window-titlebar"><span class="window-title">~/mods/air-defence-post</span></div>
+                <div class="readme-body">
+                    <h2>Air Defence Post</h2>
+                    <p class="lead" data-t="air.lead">Air defence that your side builds, and has to keep supplied.</p>
+                    <p data-t="air.text">Both positions come from the construction truck, so they can stand wherever it can drive. Without supplies the radar stops and no new missiles arrive.</p>
+                    <ul>
+                        <li data-t="air.1">Igla post, 400 supplies: a radar, a store and four soldiers. The radar tells them where to look.</li>
+                        <li data-t="air.2">S-125 battery, 1,500 supplies: radar, store and a launcher with four rails. It needs no soldiers.</li>
+                        <li data-t="air.3">Hills, woods and flying low hide you from the radar. Every part can be destroyed.</li>
+                        <li data-t="air.4">Kills count for the player who built the position.</li>
+                        <li data-t="air.5">Limits, the use of supplies and each function can be set in a file on the server.</li>
+                    </ul>
+                    <dl>
+                        <dt data-t="needs">Needs</dt><dd>WCS Armaments</dd>
+                        <dt data-t="air.side">Side</dt><dd data-t="air.soviet">Soviet only so far</dd>
+                    </dl>
+                    <p class="quiet" data-t="air.note">Own models of the S-125, measured from photos. Ranges, times and prices are chosen for the game.</p>
+                </div>
+            </article>
+            <figure class="window shot shot-b"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.post">Igla post: radar and store</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/igla-post.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+        </section>
+
+        <section class="space space-trailer" id="trailer" data-name="cargo-trailer">
+            <article class="window readme">
+                <div class="window-titlebar"><span class="window-title">~/mods/cargo-trailer</span></div>
+                <div class="readme-body">
+                    <h2>Cargo Trailer</h2>
+                    <p class="lead" data-t="trailer.lead">Carries 4,500 supplies, three times as much as the truck in front.</p>
+                    <p data-t="trailer.text">The American M1076 with sideboards, an own model made from manuals and photos. Every Ural-4320 and M923A1 can pull it.</p>
+                    <ul>
+                        <li data-t="trailer.1">Coupled by hand: open the hook, back up to the drawbar, close it. Chains, air lines and lights are then connected.</li>
+                        <li data-t="trailer.2">Weighs 15 t when full and brakes with the truck: the whole 27 t stop from 62 km/h in 33 m.</li>
+                        <li data-t="trailer.3">Both trucks get a stronger engine and a low range. The Ural can lock its centre differential, the M923A1 switch its front axle.</li>
+                        <li data-t="trailer.4">Ordered in Conflict at the heavy vehicle depot for 150 supplies, on both sides.</li>
+                    </ul>
+                    <dl>
+                        <dt data-t="needs">Needs</dt><dd data-t="trailer.needs">no other mod</dd>
+                        <dt data-t="server">Multiplayer</dt><dd data-t="sight.server">the server has to run it</dd>
+                    </dl>
+                    <p class="quiet" data-t="trailer.note">In reality a PLS truck pulls this trailer, not a Ural or an M923A1.</p>
+                </div>
+            </article>
+            <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.trailer">Ural-4320 with a full trailer</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/trailer.webp" width="2000" height="1125" alt="" loading="lazy"></button></figure>
+            <figure class="window shot shot-b"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.drawbar">Drawbar, chains and air lines</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/trailer-drawbar.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+            <figure class="window shot shot-c"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.m923">M923A1 with the same trailer</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/trailer-m923.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+        </section>
+
+        <section class="space space-deck" id="deck" data-name="vehicle-deck">
+            <div class="window deck">
+                <div class="window-titlebar"><span class="window-title" data-t="deck.title">Choose a seat, the keys change</span></div>
+                <div class="deck-body">
+                    <div class="seats" role="group" aria-label="Seat" data-t-label="seats">
+                        <button type="button" data-seat="ka52-pilot" aria-pressed="true" data-t="seat.ka52p">Ka-52, pilot</button>
+                        <button type="button" data-seat="ka52-gunner" aria-pressed="false" data-t="seat.ka52g">Ka-52, gunner</button>
+                        <button type="button" data-seat="ah64-pilot" aria-pressed="false" data-t="seat.ah64p">AH-64D, pilot</button>
+                        <button type="button" data-seat="lav25-driver" aria-pressed="false" data-t="seat.lavd">LAV-25, driver</button>
+                        <button type="button" data-seat="lav25-gunner" aria-pressed="false" data-t="seat.lavg">LAV-25, gunner</button>
+                        <button type="button" data-seat="ural-trailer" aria-pressed="false" data-t="seat.ural">Ural-4320 with trailer</button>
+                    </div>
+                    <img id="deckKeys" src="/img/mods/deck-ka52-pilot.webp" width="1360" height="840" alt="" aria-live="polite">
+                </div>
+            </div>
+            <article class="window readme">
+                <div class="window-titlebar"><span class="window-title">~/mods/vehicle-deck</span></div>
+                <div class="readme-body">
+                    <h2>Vehicle Deck</h2>
+                    <p class="lead" data-t="deck.lead">A Stream Deck that changes with the vehicle and the seat.</p>
+                    <p data-t="deck.text">The mod tells the deck what you are sitting in and what is switched on. Its 15 keys show only what this seat can do, with live numbers for speed, fuel, supplies and ammunition.</p>
+                    <ul>
+                        <li data-t="deck.1">Seats, weapons, hatches and lights are read from the vehicle, so new ones work straight away.</li>
+                        <li data-t="deck.2">Russian helicopters have the labels of their cockpit.</li>
+                        <li data-t="deck.3">Get out or switch to another window, and your own page is back.</li>
+                    </ul>
+                    <dl>
+                        <dt data-t="needs">Needs</dt><dd data-t="deck.needs">Stream Deck with 15 keys, StreamController (Linux)</dd>
+                        <dt data-t="server">Multiplayer</dt><dd data-t="sight.server">the server has to run it</dd>
+                    </dl>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="foot">
+        <p data-t="foot">Unofficial work, not affiliated with Bohemia Interactive, the WCS team or Elgato. The helicopters in the pictures come from the WCS mods.</p>
+        <p class="foot-links" id="footLinks"></p>
+    </footer>
+
+    <dialog class="viewer" id="viewer" aria-labelledby="viewerTitle">
+        <div class="window-titlebar">
+            <span class="window-title" id="viewerTitle"></span>
+            <span class="viewer-keys">
+                <button type="button" id="viewerPrev" data-t="prev">previous</button>
+                <button type="button" id="viewerNext" data-t="next">next</button>
+                <button type="button" id="viewerClose" data-t="close">close</button>
+            </span>
+        </div>
+        <img id="viewerImage" alt="">
+    </dialog>
+
+    <script src="/js/themes.js"></script>
+    <script src="/js/data.js"></script>
+    <script src="/js/mods-text.js"></script>
+    <script src="/js/mods.js"></script>
+</body>
+</html>

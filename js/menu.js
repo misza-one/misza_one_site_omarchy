@@ -42,6 +42,7 @@
     const ITEMS = {
         'about':      { icon: 'i',  label: 'About',    action: () => runCmd('about') },
         'projects':   { icon: '◆',  label: 'Projects', action: () => runCmd('projects') },
+        'mods':       { icon: '✛',  label: 'Arma Mods', detail: 'pictures and film', action: () => global.location.assign(D.mods.url) },
         'plugins':    { icon: '▤',  label: 'Plugins',  title: 'Omarchy plugins' },
         'contact':    { icon: '@',  label: 'Contact',  action: () => runCmd('contact') },
         'style':      { icon: '◐',  label: 'Style' },
@@ -114,7 +115,7 @@
     }
 
     // Stable top-level order.
-    const TOP_ORDER = ['about', 'projects', 'plugins', 'contact', 'style', 'omarchy', 'system'];
+    const TOP_ORDER = ['about', 'projects', 'mods', 'plugins', 'contact', 'style', 'omarchy', 'system'];
     tree.children.sort((a, b) => {
         const ia = TOP_ORDER.indexOf(a.id);
         const ib = TOP_ORDER.indexOf(b.id);

@@ -27,6 +27,11 @@ JS served by nginx in a Docker container.
     wires `WM` to the bar window-count label.
 - `img/` — omarchy logo watermark (inline in `index.html` as SVG, also
   `img/omarchy-logo.svg` as a standalone asset).
+- `mods/index.html` → `/mods/`: the mods for Arma Reforger, each a "workspace"
+  with tiled windows. Own styles in `css/mods.css`, own script `js/mods.js`.
+  English is the text in the HTML itself, German and Polish are in
+  `js/mods-text.js` under the same keys (`data-t`); change all three together.
+  Pictures in `img/mods`, film in `video` (AV1 first, H.264 for the rest).
 - `favicon.png` — site icon.
 
 ## Conventions
@@ -66,12 +71,14 @@ The live container is `misza-terminal` on port `8200`, image
 
 ```sh
 cd /home/miszarchy/dev/misza.one
-tar czf /tmp/misza-one-deploy.tar.gz index.html favicon.png css/ js/ img/
+tar czf /tmp/misza-one-deploy.tar.gz index.html favicon.png css/ js/ img/ mods/ video/
 scp /tmp/misza-one-deploy.tar.gz main:/tmp/misza-one-deploy/
 ssh main "docker cp /tmp/misza-one-deploy/index.html misza-terminal:/usr/share/nginx/html/ && \
           docker cp /tmp/misza-one-deploy/css/. misza-terminal:/usr/share/nginx/html/css/ && \
           docker cp /tmp/misza-one-deploy/js/. misza-terminal:/usr/share/nginx/html/js/ && \
           docker cp /tmp/misza-one-deploy/img/. misza-terminal:/usr/share/nginx/html/img/ && \
+          docker cp /tmp/misza-one-deploy/mods/. misza-terminal:/usr/share/nginx/html/mods/ && \
+          docker cp /tmp/misza-one-deploy/video/. misza-terminal:/usr/share/nginx/html/video/ && \
           docker exec misza-terminal nginx -s reload"
 # verify
 ssh main "curl -s -o /dev/null -w '%{http_code}' http://localhost:8200/health"
@@ -86,9 +93,12 @@ you rebuild the image instead, `Dockerfile` `COPY`s from the repo root.
 ```
 index.html
 favicon.png
-css/style.css
+css/{style,mods}.css
 img/omarchy-logo.svg
-js/{themes,data,terminal,layout,windows,keybinds,commands,menu,main}.js
+img/mods/
+js/{themes,data,terminal,layout,windows,keybinds,commands,menu,main,mods,mods-text}.js
+mods/index.html
+video/mods.{webm,mp4}
 nginx.conf
 Dockerfile
 docker-compose.yml
