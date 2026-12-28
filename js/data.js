@@ -50,6 +50,7 @@
         // Mods for Arma Reforger, shown by `mods`; the page is mods/index.html.
         mods: {
             url: '/mods/',
+            workshop: 'https://reforger.armaplatform.com/workshop/6469A303B9334678',
             items: [
                 { name: 'Miszacopter Mods', id: 'sight', description: 'sights, radar and cockpit screens for the WCS helicopters' },
                 { name: 'Air Defence Post', id: 'air-defence', description: 'Igla post and S-125 battery that need supplies' },
