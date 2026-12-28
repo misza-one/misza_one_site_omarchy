@@ -26,6 +26,11 @@
                 url: 'https://github.com/misza-one/logicgraph'
             },
             {
+                name: 'miszacopter-mods',
+                description: 'Sights, radar and cockpit screens for helicopters in Arma Reforger',
+                url: 'https://github.com/misza-one/miszacopter-mods'
+            },
+            {
                 name: 'misza_one',
                 description: 'This site (and its predecessors)',
                 url: 'https://github.com/misza-one/misza_one'

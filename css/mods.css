@@ -306,6 +306,15 @@ body.mods {
     color: var(--quiet);
 }
 
+.readme dd {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.readme dd a:hover {
+    color: var(--accent);
+}
+
 .readme .list {
     gap: 0;
     width: 100%;
