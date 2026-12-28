@@ -205,7 +205,7 @@ body.mods {
 @media (min-width: 1000px) {
     .space-sight,
     .space-air,
-    .space-trailer {
+    .space-trailer .tiles {
         grid-template-rows: minmax(0, 1.75fr) minmax(0, 1fr);
     }
 
@@ -231,9 +231,14 @@ body.mods {
         grid-template-rows: minmax(0, 1.25fr) minmax(0, 1fr);
     }
 
-    .space-trailer {
+    .space-trailer .tiles {
         grid-template-columns: minmax(430px, 0.95fr) 1fr 1fr;
         grid-template-areas: "text a a" "text b c";
+        min-height: calc(100svh - var(--bar) - 2 * var(--gap));
+    }
+
+    .clips {
+        grid-template-columns: 1fr 1fr;
     }
 
     .space-deck {
@@ -460,6 +465,21 @@ body.mods {
     object-fit: contain;
 }
 
+.tiles,
+.clips {
+    display: grid;
+    gap: var(--gap);
+    min-width: 0;
+}
+
+.clip video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #000;
+}
+
 /* ------------------------------------------------------------------- deck */
 
 .deck-body {
@@ -556,14 +576,14 @@ body.mods {
 
 @media (min-width: 640px) and (max-width: 999px) {
     .space-sight,
-    .space-trailer {
+    .space-trailer .tiles {
         grid-template-columns: 1fr 1fr;
     }
 
     .space-sight > .readme,
     .space-sight > .shot-a,
-    .space-trailer > .readme,
-    .space-trailer > .shot-a {
+    .space-trailer .tiles > .readme,
+    .space-trailer .tiles > .shot-a {
         grid-column: 1 / -1;
     }
 }

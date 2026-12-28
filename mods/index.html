@@ -4,11 +4,11 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Arma Reforger mods · misza.one</title>
-    <meta name="description" content="Helicopter sights, air defence, a heavy trailer and a Stream Deck that follows your vehicle: four mods for Arma Reforger, in development.">
+    <meta name="description" content="Helicopter sights, air defence, heavy trailers and a Stream Deck that follows your vehicle: four mods for Arma Reforger, in development.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://misza.one/mods/">
     <meta property="og:title" content="Arma Reforger mods · misza.one">
-    <meta property="og:description" content="Helicopter sights, air defence, a heavy trailer and a Stream Deck that follows your vehicle.">
+    <meta property="og:description" content="Helicopter sights, air defence, heavy trailers and a Stream Deck that follows your vehicle.">
     <meta property="og:image" content="https://misza.one/img/mods/og.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -55,11 +55,11 @@
                 <div class="window-titlebar"><span class="window-title">~/mods</span></div>
                 <div class="readme-body">
                     <h1 data-t="h1">Arma Reforger mods</h1>
-                    <p data-t="intro">I fly helicopters in Arma Reforger and build what I miss there: sights modelled on the real ones, air defence that needs supplies, a heavy trailer to bring them, and a Stream Deck that knows what you are sitting in.</p>
+                    <p data-t="intro">I fly helicopters in Arma Reforger and build what I miss there: sights modelled on the real ones, air defence that needs supplies, heavy trailers to bring them, and a Stream Deck that knows what you are sitting in.</p>
                     <ul class="list">
                         <li><a href="#sight"><b>Miszacopter Mods</b><span data-t="sight.short">sights, radar and cockpit screens</span></a></li>
                         <li><a href="#air-defence"><b>Air Defence Post</b><span data-t="air.short">Igla post and S-125 battery</span></a></li>
-                        <li><a href="#trailer"><b>Cargo Trailer</b><span data-t="trailer.short">M1076 with three axles</span></a></li>
+                        <li><a href="#trailer"><b>Cargo Trailer</b><span data-t="trailer.short">M1076 and SZAP-83053 with three axles</span></a></li>
                         <li><a href="#deck"><b>Vehicle Deck</b><span data-t="deck.short">Stream Deck for every vehicle</span></a></li>
                     </ul>
                     <p class="quiet" data-t="state">All four are in development. Miszacopter Mods is on the Workshop as a test version, the others are not there yet. The scenes are from the game.</p>
@@ -132,28 +132,50 @@
         </section>
 
         <section class="space space-trailer" id="trailer" data-name="cargo-trailer">
-            <article class="window readme">
-                <div class="window-titlebar"><span class="window-title">~/mods/cargo-trailer</span></div>
-                <div class="readme-body">
-                    <h2>Cargo Trailer</h2>
-                    <p class="lead" data-t="trailer.lead">Carries 4,500 supplies, three times as much as the truck in front.</p>
-                    <p data-t="trailer.text">The American M1076 with sideboards, an own model made from manuals and photos. Every Ural-4320 and M923A1 can pull it.</p>
-                    <ul>
-                        <li data-t="trailer.1">Coupled by hand: open the hook, back up to the drawbar, close it. Chains, air lines and lights are then connected.</li>
-                        <li data-t="trailer.2">Weighs 15 t when full and brakes with the truck: the whole 27 t stop from 62 km/h in 33 m.</li>
-                        <li data-t="trailer.3">Both trucks get a stronger engine and a low range. The Ural can lock its centre differential, the M923A1 switch its front axle.</li>
-                        <li data-t="trailer.4">Ordered in Conflict at the heavy vehicle depot for 150 supplies, on both sides.</li>
-                    </ul>
-                    <dl>
-                        <dt data-t="needs">Needs</dt><dd data-t="trailer.needs">no other mod</dd>
-                        <dt data-t="server">Multiplayer</dt><dd data-t="sight.server">the server has to run it</dd>
-                    </dl>
-                    <p class="quiet" data-t="trailer.note">In reality a PLS truck pulls this trailer, not a Ural or an M923A1.</p>
-                </div>
-            </article>
-            <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.trailer">Ural-4320 with a full trailer</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/trailer.webp" width="2000" height="1125" alt="" loading="lazy"></button></figure>
-            <figure class="window shot shot-b"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.drawbar">Drawbar, chains and air lines</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/trailer-drawbar.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
-            <figure class="window shot shot-c"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.m923">M923A1 with the same trailer</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/trailer-m923.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+            <div class="tiles">
+                <article class="window readme">
+                    <div class="window-titlebar"><span class="window-title">~/mods/cargo-trailer</span></div>
+                    <div class="readme-body">
+                        <h2>Cargo Trailer</h2>
+                        <p class="lead" data-t="trailer.lead">Two trailers, each carrying three times as much as the truck in front.</p>
+                        <p data-t="trailer.text">The American M1076 with sideboards takes 4,500 supplies, the Soviet SZAP-83053 4,800. Both are my own models, made from manuals, factory drawings and photos. Every Ural-4320 and M923A1 can pull either of them.</p>
+                        <ul>
+                            <li data-t="trailer.1">Coupled by hand: open the hook, back up to the drawbar, close it. Chains, air lines and lights are then connected.</li>
+                            <li data-t="trailer.2">A full M1076 weighs 15 t and brakes with the truck: the whole 27 t stop from 62 km/h in 33 m.</li>
+                            <li data-t="trailer.3">Both trucks get a stronger engine and a low range, with the levers for it in the cab. The Ural can lock its centre differential, the M923A1 switch its front axle.</li>
+                            <li data-t="trailer.5">Tyre pressure is set from the cab. With less air the trucks climb slopes on which full tyres spin.</li>
+                            <li data-t="trailer.6">Damage shows on the dashboard. With a hole in the radiator the engine overheats and seizes in the end.</li>
+                            <li data-t="trailer.4">Ordered in Conflict at the heavy vehicle depot: the M1076 on the American side for 150 supplies, the SZAP-83053 on the Soviet side for 160.</li>
+                        </ul>
+                        <dl>
+                            <dt data-t="needs">Needs</dt><dd data-t="trailer.needs">no other mod</dd>
+                            <dt data-t="server">Multiplayer</dt><dd data-t="sight.server">the server has to run it</dd>
+                        </dl>
+                        <p class="quiet" data-t="trailer.note">In reality a PLS truck pulls the M1076, not an M923A1, and the tyre panel belongs to the later M923A2.</p>
+                    </div>
+                </article>
+                <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.trailer">Ural-4320 with a full M1076</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/trailer.webp" width="2000" height="1125" alt="" loading="lazy"></button></figure>
+                <figure class="window shot shot-b"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.drawbar">Drawbar, chains and air lines</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/trailer-drawbar.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+                <figure class="window shot shot-c"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.m923">M923A1 with an M1076</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/trailer-m923.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+            </div>
+            <div class="clips">
+                <figure class="window clip"><figcaption class="window-titlebar"><span class="window-title" id="szap-meadow-title" data-t="clip.meadow">SZAP-83053 across a meadow, fully loaded</span></figcaption><video controls playsinline preload="none" poster="/img/mods/szap-meadow.webp" width="1920" height="1080" aria-labelledby="szap-meadow-title">
+                    <source src="/video/szap-meadow.webm" type='video/webm; codecs="av01.0.08M.10, opus"'>
+                    <source src="/video/szap-meadow.mp4" type="video/mp4">
+                </video></figure>
+                <figure class="window clip"><figcaption class="window-titlebar"><span class="window-title" id="szap-runway-title" data-t="clip.runway">SZAP-83053 on the runway</span></figcaption><video controls playsinline preload="none" poster="/img/mods/szap-runway.webp" width="1920" height="1080" aria-labelledby="szap-runway-title">
+                    <source src="/video/szap-runway.webm" type='video/webm; codecs="av01.0.08M.10, opus"'>
+                    <source src="/video/szap-runway.mp4" type="video/mp4">
+                </video></figure>
+                <figure class="window clip"><figcaption class="window-titlebar"><span class="window-title" id="trailer-cabs-title" data-t="clip.cabs">Levers and tyre panel in the cabs</span></figcaption><video controls playsinline preload="none" poster="/img/mods/trailer-cabs.webp" width="1920" height="1080" aria-labelledby="trailer-cabs-title">
+                    <source src="/video/trailer-cabs.webm" type='video/webm; codecs="av01.0.08M.10, opus"'>
+                    <source src="/video/trailer-cabs.mp4" type="video/mp4">
+                </video></figure>
+                <figure class="window clip"><figcaption class="window-titlebar"><span class="window-title" id="trailer-seized-title" data-t="clip.seized">Hole in the radiator: after 2:23 the engine seizes</span></figcaption><video controls playsinline preload="none" poster="/img/mods/trailer-seized.webp" width="1920" height="1080" aria-labelledby="trailer-seized-title">
+                    <source src="/video/trailer-seized.webm" type='video/webm; codecs="av01.0.08M.10, opus"'>
+                    <source src="/video/trailer-seized.mp4" type="video/mp4">
+                </video></figure>
+            </div>
         </section>
 
         <section class="space space-deck" id="deck" data-name="vehicle-deck">

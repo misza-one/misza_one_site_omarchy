@@ -98,7 +98,7 @@ img/omarchy-logo.svg
 img/mods/
 js/{themes,data,terminal,layout,windows,keybinds,commands,menu,main,mods,mods-text}.js
 mods/index.html
-video/mods.{webm,mp4}
+video/{mods,szap-meadow,szap-runway,trailer-cabs,trailer-seized}.{webm,mp4}
 nginx.conf
 Dockerfile
 docker-compose.yml

@@ -126,6 +126,15 @@
         else if (e.key === 'ArrowRight') show(at + 1);
     });
 
+    // ----------------------------------------------------------------- clips
+
+    const films = [...document.querySelectorAll('video')];
+    for (const film of films) {
+        film.addEventListener('play', () => {
+            for (const other of films) if (other !== film) other.pause();
+        });
+    }
+
     // ---------------------------------------------------------------- footer
 
     for (const s of global.SITE_DATA.social) {
