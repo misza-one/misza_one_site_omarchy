@@ -210,8 +210,19 @@ body.mods {
     }
 
     .space-sight {
-        grid-template-columns: minmax(430px, 1.4fr) 1fr 1fr 1fr;
-        grid-template-areas: "text a a a" "text b c d";
+        grid-template-columns: minmax(430px, 0.95fr) 1fr 1fr;
+        grid-template-rows: minmax(0, 1.45fr) minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-areas: "text a a" "text h b" "text c d";
+        min-height: max(1180px, 82vw);
+    }
+
+    .space-sight .readme-body {
+        position: sticky;
+        top: var(--bar);
+    }
+
+    .mods .space-sight .readme {
+        overflow: visible;
     }
 
     .space-air {
@@ -239,6 +250,7 @@ body.mods {
     .shot-b { grid-area: b; }
     .shot-c { grid-area: c; }
     .shot-d { grid-area: d; }
+    .shot-h { grid-area: h; }
 }
 
 /* ------------------------------------------------------------------- text */
@@ -543,12 +555,9 @@ body.mods {
 }
 
 @media (min-width: 640px) and (max-width: 999px) {
+    .space-sight,
     .space-trailer {
         grid-template-columns: 1fr 1fr;
-    }
-
-    .space-sight {
-        grid-template-columns: 1fr 1fr 1fr;
     }
 
     .space-sight > .readme,
