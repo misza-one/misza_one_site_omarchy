@@ -15,7 +15,8 @@ RUN TAG="${BUILD_TAG:-$(date +%Y%m%d%H%M%S)}" && \
     sed -i -E \
         -e "s#(src=\"/?js/[^\"?]+)#\1?v=${TAG}#g" \
         -e "s#(href=\"/?css/[^\"?]+)#\1?v=${TAG}#g" \
-        /usr/share/nginx/html/index.html /usr/share/nginx/html/mods/index.html
+        /usr/share/nginx/html/index.html /usr/share/nginx/html/mods/index.html && \
+    sed -i -E "s#(/(img/mods|video)/[a-z0-9-]+\.(webp|jpg|webm|mp4))#\1?v=${TAG}#g" /usr/share/nginx/html/mods/index.html
 EXPOSE 80
 HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
     CMD wget --quiet --tries=1 --spider http://127.0.0.1/health || exit 1
