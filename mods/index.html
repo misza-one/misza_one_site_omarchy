@@ -33,6 +33,7 @@
             <a href="#air-defence" data-space="air-defence">4</a>
             <a href="#trailer" data-space="trailer">5</a>
             <a href="#deck" data-space="deck">6</a>
+            <a href="#server-rules" data-space="server-rules">7</a>
         </nav>
         <span class="bar-spacer"></span>
         <span class="bar-here" id="here" aria-hidden="true"></span>
@@ -61,6 +62,7 @@
                         <li><a href="#air-defence"><b>Air Defence</b><span data-t="air.short">posts with Igla and Stinger, batteries S-125 and HAWK</span></a></li>
                         <li><a href="#trailer"><b>Cargo Trailer</b><span data-t="trailer.short">M1076 and SZAP-83053 with three axles</span></a></li>
                         <li><a href="#deck"><b>Vehicle Deck</b><span data-t="deck.short">Stream Deck for every vehicle</span></a></li>
+                        <li><a href="#server-rules"><b>Misza's Server Rules</b><span data-t="rules.short">prices, limits and supplies for Conflict servers</span></a></li>
                     </ul>
                     <p class="quiet" data-t="state">Everything here is in development. What has a download link is on the Workshop as a test version. The scenes are from the game.</p>
                 </div>
@@ -259,6 +261,47 @@
                     </dl>
                 </div>
             </article>
+        </section>
+
+        <section class="space space-rules" id="server-rules" data-name="server-rules">
+            <article class="window readme">
+                <div class="window-titlebar"><span class="window-title">~/mods/server-rules</span></div>
+                <div class="readme-body">
+                    <h2>Misza's Server Rules</h2>
+                    <p class="lead" data-t="rules.lead">For owners of Conflict servers: prices, vehicle limits and supplies in one file. As long as you change nothing in it, the mod changes nothing.</p>
+                    <p data-t="rules.text">The file is written at the first start and explains every line. You switch on what you want. In the chat of an admin, #rules reload reads it again without a restart.</p>
+                    <ul>
+                        <li data-t="rules.1">A ready price list with ranks for the vehicles of the game, WCS and RHS. Both sides pay the same for the same kind of vehicle. Your own lines count more.</li>
+                        <li data-t="rules.2">How many attack and transport helicopters, tanks, armoured and air defence vehicles a side may have at once. What is destroyed, or empty for 20 minutes, does not count.</li>
+                        <li data-t="rules.3">What the main base gets, what the stores on the way hold, how fast they fill up and from how far trucks can load.</li>
+                        <li data-t="rules.4">How far players can build around a base and around a construction truck.</li>
+                        <li data-t="rules.5">Up to which distance soldiers with Igla or Stinger lock on aircraft (with WCS Armaments).</li>
+                    </ul>
+                    <dl>
+                        <dt data-t="needs">Needs</dt><dd data-t="trailer.needs">no other mod</dd>
+                        <dt data-t="server">Multiplayer</dt><dd data-t="sight.server">the server has to run it</dd>
+                        <dt data-t="get">Download</dt><dd><a href="https://reforger.armaplatform.com/workshop/6469A303B9370000" rel="noopener">Miszas Server Rules</a> <span data-t="get.test">(Arma Reforger Workshop, test version)</span></dd>
+                    </dl>
+                    <p class="quiet" data-t="rules.note">The most expensive vehicles cost up to 16,500 supplies. With WCS a base holds 15,000, and more with a depot. In the bare game it holds only 1,000: set lower prices of your own there.</p>
+                </div>
+            </article>
+            <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.rules">The limit is reached: grey cards with "1 of 1 in use"</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/rules-menu.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+            <figure class="window file"><figcaption class="window-titlebar"><span class="window-title" data-t="rules.file">ServerRules.json as delivered: everything is off or as in the scenario</span></figcaption><pre><span>"prices": <b>false</b></span>
+<span>"limits": <b>false</b></span>
+<span>"limit_attack": <b>2</b></span>
+<span>"limit_transport": <b>4</b></span>
+<span>"limit_tank": <b>2</b></span>
+<span>"limit_armour": <b>4</b></span>
+<span>"limit_airdefence": <b>2</b></span>
+<span>"friendlyKillPoints": <b>0</b></span>
+<span>"soldierMissileLockRange": <b>0</b></span>
+<span>"mainBaseSuppliesPerMinute": <b>-1</b></span>
+<span>"baseRadius": <b>0</b></span>
+<span>"truckBuildingRadius": <b>0</b></span>
+<span>"storeCapacity": <b>0</b></span>
+<span>"storeSuppliesPerMinute": <b>0</b></span>
+<span>"loadingRange": <b>0</b></span>
+<span>"own": <b>[]</b></span></pre></figure>
         </section>
     </main>
 

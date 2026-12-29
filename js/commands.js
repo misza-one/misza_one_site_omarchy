@@ -80,7 +80,7 @@
                 { html: '  ' + link(D.mods.url + '#' + m.id, m.name) },
                 { html: '    <span class="t-dim">' + esc(m.description) + '</span>' }
             ]);
-            if (m.workshop) out([{ html: '    ' + link(m.workshop, 'workshop, test version') }]);
+            if (m.workshop) out([{ html: '    ' + link(m.workshop, 'workshop, test version' + (m.listed ? ', listed as "' + m.listed + '"' : '')) }]);
         }
         out([
             { text: '' },

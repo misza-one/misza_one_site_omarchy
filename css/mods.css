@@ -251,6 +251,15 @@ body.mods {
         grid-template-columns: 1fr;
     }
 
+    .space-rules {
+        grid-template-columns: minmax(430px, 0.95fr) 2fr;
+        grid-template-areas: "text a" "text file";
+        grid-template-rows: minmax(420px, 1fr) auto;
+    }
+
+    .space-rules .shot-open img { object-position: 0 50%; }
+    .file { grid-area: file; }
+
     .space .readme { grid-area: text; }
     .space-top .readme, .space-deck .readme, .space .howto { grid-area: auto; }
     .shot-a { grid-area: a; }
@@ -459,6 +468,25 @@ body.mods {
     min-height: 0;
     width: 100%;
     object-fit: contain;
+}
+
+/* ------------------------------------------------------------------- file */
+
+.file pre {
+    padding: 18px 24px 22px;
+    columns: 34ch 2;
+    column-gap: 4ch;
+    font: inherit;
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--quiet);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.file b {
+    font-weight: 400;
+    color: var(--accent);
 }
 
 /* ------------------------------------------------------------------- film */
