@@ -204,7 +204,6 @@ body.mods {
 
 @media (min-width: 1000px) {
     .space-sight,
-    .space-air,
     .space-trailer .tiles {
         grid-template-rows: minmax(0, 1.75fr) minmax(0, 1fr);
     }
@@ -216,19 +215,22 @@ body.mods {
         min-height: max(1180px, 82vw);
     }
 
-    .space-sight .readme-body {
+    .space-sight .readme-body,
+    .space-air .readme-body {
         position: sticky;
         top: var(--bar);
     }
 
-    .mods .space-sight .readme {
+    .mods .space-sight .readme,
+    .mods .space-air .readme {
         overflow: visible;
     }
 
     .space-air {
-        grid-template-columns: 1.5fr minmax(430px, 0.95fr);
-        grid-template-areas: "a text" "b text";
-        grid-template-rows: minmax(0, 1.25fr) minmax(0, 1fr);
+        grid-template-columns: 1fr 1fr minmax(430px, 0.95fr);
+        grid-template-areas: "a a text" "b b text" "c d text";
+        grid-template-rows: minmax(0, 1.9fr) minmax(0, 1.9fr) minmax(0, 1fr);
+        min-height: max(1240px, 96vw);
     }
 
     .space-trailer .tiles {
@@ -582,10 +584,12 @@ body.mods {
 
 @media (min-width: 640px) and (max-width: 999px) {
     .space-sight,
+    .space-air,
     .space-trailer .tiles {
         grid-template-columns: 1fr 1fr;
     }
 
+    .space-air > .readme,
     .space-sight > .readme,
     .space-sight > .shot-a,
     .space-trailer .tiles > .readme,

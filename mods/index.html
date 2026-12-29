@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Arma Reforger mods · misza.one</title>
-    <meta name="description" content="Helicopter sights, air defence, heavy trailers and a Stream Deck that follows your vehicle: four mods for Arma Reforger, in development.">
+    <meta name="description" content="Helicopter sights, air defence, heavy trailers and a Stream Deck that follows your vehicle: mods for Arma Reforger, in development.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://misza.one/mods/">
     <meta property="og:title" content="Arma Reforger mods · misza.one">
@@ -58,11 +58,11 @@
                     <p data-t="intro">I fly helicopters in Arma Reforger and build what I miss there: sights modelled on the real ones, air defence that needs supplies, heavy trailers to bring them, and a Stream Deck that knows what you are sitting in.</p>
                     <ul class="list">
                         <li><a href="#sight"><b>Miszacopter Mods</b><span data-t="sight.short">sights, radar and cockpit screens</span></a></li>
-                        <li><a href="#air-defence"><b>Air Defence Post</b><span data-t="air.short">Igla post and S-125 battery</span></a></li>
+                        <li><a href="#air-defence"><b>Air Defence</b><span data-t="air.short">posts with Igla and Stinger, batteries S-125 and HAWK</span></a></li>
                         <li><a href="#trailer"><b>Cargo Trailer</b><span data-t="trailer.short">M1076 and SZAP-83053 with three axles</span></a></li>
                         <li><a href="#deck"><b>Vehicle Deck</b><span data-t="deck.short">Stream Deck for every vehicle</span></a></li>
                     </ul>
-                    <p class="quiet" data-t="state">All four are in development. Miszacopter Mods and Vehicle Deck are on the Workshop as test versions, the other two are not there yet. The scenes are from the game.</p>
+                    <p class="quiet" data-t="state">Everything here is in development. Miszacopter Mods and Vehicle Deck are on the Workshop as test versions, the others are not there yet. The scenes are from the game.</p>
                 </div>
             </div>
         </section>
@@ -106,29 +106,31 @@
             <figure class="window shot shot-d"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.gunner">Ka-52 gunner: target held by the camera</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ka52-gunner.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
         </section>
 
-        <section class="space space-air" id="air-defence" data-name="air-defence-post">
-            <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.battery">S-125 battery: launcher, radar, cabin, generator</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/s125-battery.webp" width="2000" height="1125" alt="" loading="lazy"></button></figure>
+        <section class="space space-air" id="air-defence" data-name="air-defence">
+            <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.battery">S-125 battery: launcher, generator, radar, cabin</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/s125-battery.webp" width="2000" height="1125" alt="" loading="lazy"></button></figure>
+            <figure class="window shot shot-b"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.hawk">HAWK battery: launcher, generator, radar, cabin</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/hawk-battery.webp" width="2000" height="1125" alt="" loading="lazy"></button></figure>
             <article class="window readme">
-                <div class="window-titlebar"><span class="window-title">~/mods/air-defence-post</span></div>
+                <div class="window-titlebar"><span class="window-title">~/mods/air-defence</span></div>
                 <div class="readme-body">
-                    <h2>Air Defence Post</h2>
+                    <h2>Air Defence</h2>
                     <p class="lead" data-t="air.lead">Air defence that your side builds, and has to keep supplied.</p>
-                    <p data-t="air.text">Both positions come from the construction truck, so they can stand wherever it can drive. Without supplies the radar stops and no new missiles arrive.</p>
+                    <p data-t="air.text">Two mods, because not every server wants bots: Air Defence Post has soldiers, Air Defence Battery works without them. Both are built from the construction truck, so they can stand wherever it can drive. Without supplies the radar stops and no new missiles arrive.</p>
                     <ul>
-                        <li data-t="air.1">Igla post, 400 supplies: a radar, a store and four soldiers. The radar tells them where to look.</li>
-                        <li data-t="air.2">S-125 battery, 1,500 supplies: radar, store and a launcher with four rails. It needs no soldiers.</li>
+                        <li data-t="air.1">Air Defence Post, 400 supplies: a radar, a store and four soldiers, on the Soviet side with Igla, on the American one with Stinger. The radar tells them where to look.</li>
+                        <li data-t="air.2">Air Defence Battery, 1,500 supplies: radar, store and a launcher that fires by itself, the S-125 with four missiles or the HAWK with three.</li>
                         <li data-t="air.3">Hills, woods and flying low hide you from the radar. Every part can be destroyed.</li>
                         <li data-t="air.4">Kills count for the player who built the position.</li>
-                        <li data-t="air.5">Limits, the use of supplies and each function can be set in a file on the server.</li>
+                        <li data-t="air.5">Prices, limits, the use of supplies and each function can be set in a file on the server.</li>
                     </ul>
                     <dl>
                         <dt data-t="needs">Needs</dt><dd>WCS Armaments</dd>
-                        <dt data-t="air.side">Side</dt><dd data-t="air.soviet">Soviet only so far</dd>
+                        <dt data-t="air.side">Sides</dt><dd data-t="air.sides">Soviet with Igla and S-125, American with Stinger and HAWK; same ranges and costs</dd>
                     </dl>
-                    <p class="quiet" data-t="air.note">Own models of the S-125, measured from photos. Ranges, times and prices are chosen for the game.</p>
+                    <p class="quiet" data-t="air.note">Both batteries and the radar of the Stinger post are my own models, measured from photos; the generators are partly guessed. Ranges, times and prices are chosen for the game.</p>
                 </div>
             </article>
-            <figure class="window shot shot-b"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.post">Igla post: radar and store</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/igla-post.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+            <figure class="window shot shot-c"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.post">Igla post</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/igla-post.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+            <figure class="window shot shot-d"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.stinger">Stinger post</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/stinger-post.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
         </section>
 
         <section class="space space-trailer" id="trailer" data-name="cargo-trailer">
@@ -242,11 +244,17 @@
                         <li data-t="deck.2">Russian helicopters have the labels of their cockpit.</li>
                         <li data-t="deck.3">Get out or switch to another window, and your own page is back.</li>
                     </ul>
+                    <h3 data-t="deck.how">Installing</h3>
+                    <ul>
+                        <li data-t="deck.windows">Windows: open the plugin and agree to it and to its profile.</li>
+                        <li data-t="deck.linux">Linux: unpack the plugin into the plugins folder of StreamController and start that again. The README inside has the path.</li>
+                        <li data-t="deck.mod">Subscribe to the mod in the Workshop, or join a server that runs it. Get into a vehicle, and the keys change.</li>
+                    </ul>
                     <dl>
-                        <dt data-t="needs">Needs</dt><dd data-t="deck.needs">Stream Deck (15 keys or XL) and my plugin</dd>
-                        <dt data-t="plugin">Plugin</dt><dd data-t="deck.plugin">on Windows for Elgato's app (7.1 or newer), on Linux for StreamController; not for download yet</dd>
-                        <dt data-t="server">Multiplayer</dt><dd data-t="sight.server">the server has to run it</dd>
+                        <dt data-t="needs">Needs</dt><dd data-t="deck.needs">Stream Deck (15 keys or XL) and the plugin</dd>
+                                                <dt data-t="server">Multiplayer</dt><dd data-t="sight.server">the server has to run it</dd>
                         <dt data-t="get">Download</dt><dd><a href="https://reforger.armaplatform.com/workshop/6469A303B934F000" rel="noopener">Arma Reforger Workshop</a> <span data-t="sight.test">(test version)</span></dd>
+                        <dt data-t="plugin">Plugin</dt><dd><a href="/download/VehicleDeck.streamDeckPlugin" download>Windows</a> <span data-t="deck.elgato">for Elgato's app, 7.1 or newer</span><br><a href="/download/VehicleDeck-StreamController.zip" download>Linux</a> <span data-t="deck.controller">for StreamController (both test versions)</span></dd>
                     </dl>
                 </div>
             </article>
