@@ -210,9 +210,9 @@ body.mods {
 
     .space-sight {
         grid-template-columns: minmax(430px, 0.95fr) 1fr 1fr;
-        grid-template-rows: minmax(0, 1.45fr) minmax(0, 1fr) minmax(0, 1fr);
-        grid-template-areas: "text a a" "text h b" "text c d";
-        min-height: max(1180px, 82vw);
+        grid-template-rows: minmax(0, 1.45fr) auto minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-areas: "text a a" "text f f" "text h b" "text c d";
+        min-height: max(1640px, 122vw);
     }
 
     .space-sight .readme-body,
@@ -274,6 +274,7 @@ body.mods {
     .shot-c { grid-area: c; }
     .shot-d { grid-area: d; }
     .shot-h { grid-area: h; }
+    .clip-f { grid-area: f; }
 }
 
 @media (min-width: 1800px) {
@@ -651,6 +652,7 @@ body.mods {
     .space-air > .readme,
     .space-sight > .readme,
     .space-sight > .shot-a,
+    .space-sight > .clip-f,
     .space-trailer .tiles > .readme,
     .space-trailer .tiles > .clip,
     .space-trailer .tiles > .shot-a {
