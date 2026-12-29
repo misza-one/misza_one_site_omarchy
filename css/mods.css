@@ -610,12 +610,23 @@ body.mods {
         padding: 0 8px;
     }
 
-    .bar-theme {
+    .bar-theme,
+    .bar-spacer {
         display: none;
     }
 
+    .bar-spaces {
+        flex: 1;
+        min-width: 0;
+    }
+
     .bar-spaces a {
-        width: 27px;
+        flex: 1;
+        width: auto;
+    }
+
+    .bar-lang button {
+        min-width: 28px;
     }
 
     .mods .window {
