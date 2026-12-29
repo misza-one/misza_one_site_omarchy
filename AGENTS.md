@@ -98,7 +98,8 @@ img/omarchy-logo.svg
 img/mods/
 js/{themes,data,terminal,layout,windows,keybinds,commands,menu,main,mods,mods-text}.js
 mods/index.html
-video/{mods,szap-meadow,szap-runway,trailer-cabs,trailer-seized}.{webm,mp4}
+video/{mods,szap-meadow,szap-runway,trailer-cabs,trailer-seized,trailer-dashboards}.{webm,mp4}
+video/howto-{couple,hill-ural,hill-m923,back,air-ural,air-m923}.{webm,mp4}
 nginx.conf
 Dockerfile
 docker-compose.yml

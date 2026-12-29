@@ -250,7 +250,7 @@ body.mods {
     }
 
     .space .readme { grid-area: text; }
-    .space-top .readme, .space-deck .readme { grid-area: auto; }
+    .space-top .readme, .space-deck .readme, .space .howto { grid-area: auto; }
     .shot-a { grid-area: a; }
     .shot-b { grid-area: b; }
     .shot-c { grid-area: c; }
@@ -279,6 +279,12 @@ body.mods {
     line-height: 1.15;
     letter-spacing: -0.03em;
     text-wrap: balance;
+}
+
+.readme h3 {
+    font-size: 1.3rem;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
 }
 
 .readme .lead {
@@ -565,7 +571,7 @@ body.mods {
         min-height: calc(100svh - var(--bar));
     }
 
-    .space .readme {
+    .space .readme:not(.howto) {
         order: -1;
     }
 
