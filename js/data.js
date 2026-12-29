@@ -53,7 +53,7 @@
             items: [
                 { name: 'Miszacopter Mods', id: 'sight', description: 'sights, radar and cockpit screens for the WCS helicopters', workshop: 'https://reforger.armaplatform.com/workshop/6469A303B9334678' },
                 { name: 'Air Defence', id: 'air-defence', description: 'posts with Igla and Stinger, batteries S-125 and HAWK' },
-                { name: 'Cargo Trailer', id: 'trailer', description: 'three-axle trailers for the Ural-4320 and M923A1', workshop: 'https://reforger.armaplatform.com/workshop/6469A303B9360000' },
+                { name: "Misza's Garage", id: 'garage', description: 'ground vehicles: two heavy trailers and the trucks that pull them', workshop: 'https://reforger.armaplatform.com/workshop/6469A303B9360000', listed: "Miszas Garage" },
                 { name: 'Vehicle Deck', id: 'deck', description: 'Stream Deck that follows the vehicle and the seat', workshop: 'https://reforger.armaplatform.com/workshop/6469A303B934F000' },
                 { name: "Misza's Server Rules", id: 'server-rules', description: 'prices, limits and supplies for Conflict servers', workshop: 'https://reforger.armaplatform.com/workshop/6469A303B9370000', listed: "Miszas Server Rules" }
             ]

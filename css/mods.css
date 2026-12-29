@@ -380,6 +380,11 @@ body.mods {
     background: var(--row-bg);
 }
 
+.old-name {
+    position: absolute;
+    margin-top: calc(-1 * var(--gap));
+}
+
 /* --------------------------------------------------------------- pictures */
 
 .mods .window-titlebar {
