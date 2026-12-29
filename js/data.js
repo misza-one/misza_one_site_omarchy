@@ -50,12 +50,11 @@
         // Mods for Arma Reforger, shown by `mods`; the page is mods/index.html.
         mods: {
             url: '/mods/',
-            workshop: 'https://reforger.armaplatform.com/workshop/6469A303B9334678',
             items: [
-                { name: 'Miszacopter Mods', id: 'sight', description: 'sights, radar and cockpit screens for the WCS helicopters' },
+                { name: 'Miszacopter Mods', id: 'sight', description: 'sights, radar and cockpit screens for the WCS helicopters', workshop: 'https://reforger.armaplatform.com/workshop/6469A303B9334678' },
                 { name: 'Air Defence Post', id: 'air-defence', description: 'Igla post and S-125 battery that need supplies' },
                 { name: 'Cargo Trailer', id: 'trailer', description: 'three-axle M1076 for the Ural-4320 and M923A1' },
-                { name: 'Vehicle Deck', id: 'deck', description: 'Stream Deck that follows the vehicle and the seat' }
+                { name: 'Vehicle Deck', id: 'deck', description: 'Stream Deck that follows the vehicle and the seat', workshop: 'https://reforger.armaplatform.com/workshop/6469A303B934F000' }
             ]
         },
 

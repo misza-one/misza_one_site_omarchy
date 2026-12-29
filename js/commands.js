@@ -72,8 +72,7 @@
         const { out, esc, link } = ctx;
         out([
             { text: 'arma reforger mods', class: 'section' },
-            { html: '  <span class="t-dim">in development; miszacopter mods is on the workshop as a test version</span>' },
-            { html: '  ' + link(D.mods.workshop) },
+            { html: '  <span class="t-dim">in development; two are on the workshop as test versions</span>' },
             { text: '' }
         ]);
         for (const m of D.mods.items) {
@@ -81,6 +80,7 @@
                 { html: '  ' + link(D.mods.url + '#' + m.id, m.name) },
                 { html: '    <span class="t-dim">' + esc(m.description) + '</span>' }
             ]);
+            if (m.workshop) out([{ html: '    ' + link(m.workshop, 'workshop, test version') }]);
         }
         out([
             { text: '' },
