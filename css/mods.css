@@ -666,6 +666,16 @@ body.mods {
         border: 1px solid var(--card-border);
     }
 
+    .mods figcaption.window-titlebar {
+        height: auto;
+        min-height: 30px;
+        padding: 5px 12px;
+    }
+
+    .mods figcaption .window-title {
+        white-space: normal;
+    }
+
     .wallpaper {
         height: 62%;
         object-position: 48% 50%;
