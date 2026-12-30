@@ -128,10 +128,18 @@
 
     // ----------------------------------------------------------------- clips
 
+    // One film at a time. A browser goes on fetching a film that is only paused, and all of them share one connection: after
+    // three large ones the next would wait ten seconds. So the others let go of theirs, and later go on where they were.
     const films = [...document.querySelectorAll('video')];
     for (const film of films) {
         film.addEventListener('play', () => {
-            for (const other of films) if (other !== film) other.pause();
+            for (const other of films) {
+                if (other === film || !(other.readyState || other.networkState === other.NETWORK_LOADING)) continue;
+                const time = other.ended ? 0 : other.currentTime;
+                other.pause();
+                other.load();
+                if (time) other.addEventListener('loadedmetadata', () => { other.currentTime = time; }, { once: true });
+            }
         });
     }
 
