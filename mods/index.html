@@ -79,40 +79,100 @@
             </figure>
         </section>
 
-        <section class="space space-sight" id="sight" data-name="miszacopter-mods">
-            <article class="window readme">
-                <div class="window-titlebar"><span class="window-title">~/mods/miszacopter-mods</span></div>
+        <section class="space" id="sight" data-name="miszacopter-mods">
+            <div class="tiles tiles-sight">
+                <article class="window readme">
+                    <div class="window-titlebar"><span class="window-title">~/mods/miszacopter-mods</span></div>
+                    <div class="readme-body">
+                        <h2>Miszacopter Mods</h2>
+                        <p class="lead" data-t="sight.lead">Sights modelled on the real ones, radar and cockpit screens for combat helicopters.</p>
+                        <p data-t="sight.text">The sight shows where your rockets and shells will land if you fire now, with speed, nose angle, wind, terrain, buildings and trees taken into account. You see it where the real helicopter has it: on the glass of the Mi-24 and AH-1S, on the HUD of the Ka-52, in front of the eye in the AH-64D.</p>
+                        <ul>
+                            <li data-t="sight.1">Fire lock: hold the trigger, and the weapon waits until the shot would hit.</li>
+                            <li data-t="sight.2">Ka-52: radar, moving map, nose camera with thermal view, defence and systems pages on the cockpit screens.</li>
+                            <li data-t="sight.5">Ka-52: when a missile comes, the defence page opens by itself. A tone and a Russian voice tell you from where, and which missile it is. They also warn you when the radar of my air defence mods has found you.</li>
+                            <li data-t="sight.3">Pilot and gunner share the radar and their marks, and each has a target of their own.</li>
+                            <li data-t="sight.4">The gunner's cannon sets range and lead by itself.</li>
+                            <li data-t="sight.6">Above 1080p the gunner's camera is drawn at half resolution for as long as a strong zoom costs too many frames.</li>
+                        </ul>
+                        <dl>
+                            <dt data-t="needs">Needs</dt><dd data-t="sight.needs">no other mod; made for the WCS helicopters</dd>
+                            <dt data-t="server">Multiplayer</dt><dd data-t="sight.server">the server has to run it</dd>
+                            <dt data-t="get">Download</dt><dd><a href="https://reforger.armaplatform.com/workshop/6469A303B9334678" rel="noopener">Arma Reforger Workshop</a> <span data-t="sight.test">(test version)</span></dd>
+                            <dt data-t="source">Source code</dt><dd><a href="https://github.com/misza-one/miszacopter-mods" rel="noopener">GitHub</a></dd>
+                            <dt data-t="voice">Voice</dt><dd><span data-t="voice.made">synthetic, made with</span> <a href="https://github.com/bgub/pokka" rel="noopener">Pokka</a>; <span data-t="voice.preset">its pattern is from Google's</span> <a href="https://huggingface.co/datasets/google/fleurs-r" rel="noopener">FLEURS-R</a> (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>), <span data-t="voice.changed">modified</span></dd>
+                        </dl>
+                        <p class="quiet" data-t="sight.note">The displays follow photos, films and manuals. Where I found no source, as for the radar page, the look is my own. The missile warning follows a recording that is said to be from a real Ka-52. The warning of a radar, and every missile name but Stinger, are my addition.</p>
+                    </div>
+                </article>
+                <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.screens">Ka-52: radar with marked targets, systems, nose camera</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ka52-screens.webp" width="2000" height="959" alt="" loading="lazy"></button></figure>
+                <figure class="window clip clip-f"><figcaption class="window-titlebar"><span class="window-title" id="ka52-warning-title" data-t="clip.warning">Ka-52, with sound: a radar has found it, then a missile comes</span></figcaption><video controls playsinline preload="none" poster="/img/mods/ka52-warning.webp" width="1920" height="1080" aria-labelledby="ka52-warning-title">
+                    <source src="/video/ka52-warning.webm" type='video/webm; codecs="av01.0.08M.10, opus"'>
+                    <source src="/video/ka52-warning.mp4" type="video/mp4">
+                </video></figure>
+                <figure class="window shot shot-h"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.hud">Ka-52: HUD in its night colour</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ka52-hud.webp" width="1920" height="1080" alt="" loading="lazy"></button></figure>
+                <figure class="window shot shot-b"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.mi24">Mi-24: cross and range arc on the glass</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/mi24-sight.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+                <figure class="window shot shot-c"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ah64">AH-64D: aiming cross in front of the eye</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-sight.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+                <figure class="window shot shot-d"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.gunner">Ka-52 gunner: target held by the camera</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ka52-gunner.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+            </div>
+            <div class="window readme howto" id="ka-52">
+                <div class="window-titlebar"><span class="window-title">~/mods/miszacopter-mods/howto</span></div>
                 <div class="readme-body">
-                    <h2>Miszacopter Mods</h2>
-                    <p class="lead" data-t="sight.lead">Sights modelled on the real ones, radar and cockpit screens for combat helicopters.</p>
-                    <p data-t="sight.text">The sight shows where your rockets and shells will land if you fire now, with speed, nose angle, wind, terrain, buildings and trees taken into account. You see it where the real helicopter has it: on the glass of the Mi-24 and AH-1S, on the HUD of the Ka-52, in front of the eye in the AH-64D.</p>
-                    <ul>
-                        <li data-t="sight.1">Fire lock: hold the trigger, and the weapon waits until the shot would hit.</li>
-                        <li data-t="sight.2">Ka-52: radar, moving map, nose camera with thermal view, defence and systems pages on the cockpit screens.</li>
-                        <li data-t="sight.5">Ka-52: when a missile comes, the defence page opens by itself. A tone and a Russian voice tell you from where, and which missile it is. They also warn you when the radar of my air defence mods has found you.</li>
-                        <li data-t="sight.3">Pilot and gunner share the radar and their marks, and each has a target of their own.</li>
-                        <li data-t="sight.4">The gunner's cannon sets range and lead by itself.</li>
-                        <li data-t="sight.6">Above 1080p the gunner's camera is drawn at half resolution for as long as a strong zoom costs too many frames.</li>
-                    </ul>
-                    <dl>
-                        <dt data-t="needs">Needs</dt><dd data-t="sight.needs">no other mod; made for the WCS helicopters</dd>
-                        <dt data-t="server">Multiplayer</dt><dd data-t="sight.server">the server has to run it</dd>
-                        <dt data-t="get">Download</dt><dd><a href="https://reforger.armaplatform.com/workshop/6469A303B9334678" rel="noopener">Arma Reforger Workshop</a> <span data-t="sight.test">(test version)</span></dd>
-                        <dt data-t="source">Source code</dt><dd><a href="https://github.com/misza-one/miszacopter-mods" rel="noopener">GitHub</a></dd>
-                        <dt data-t="voice">Voice</dt><dd><span data-t="voice.made">synthetic, made with</span> <a href="https://github.com/bgub/pokka" rel="noopener">Pokka</a>; <span data-t="voice.preset">its pattern is from Google's</span> <a href="https://huggingface.co/datasets/google/fleurs-r" rel="noopener">FLEURS-R</a> (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>), <span data-t="voice.changed">modified</span></dd>
-                    </dl>
-                    <p class="quiet" data-t="sight.note">The displays follow photos, films and manuals. Where I found no source, as for the radar page, the look is my own. The missile warning follows a recording that is said to be from a real Ka-52. The warning of a radar, and every missile name but Stinger, are my addition.</p>
+                    <h3 data-t="howto.title">Step by step</h3>
+                    <p data-t="kahow.text">How the pilot and the gunner of the Ka-52 find a target and hit it, and with which keys. NUM is the number pad, Shift the left one. In the films a key turns blue while it is pressed.</p>
+                    <p class="quiet" data-t="kahow.added">Where I found nothing like it in the real Ka-52, the film says “addition of the mod”: at the straight view of the screens, the single scan, the memory of the radar, the coloured marks and the yellow corners in the gunner's camera. The look of the radar page is my own, too.</p>
                 </div>
-            </article>
-            <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.screens">Ka-52: radar with marked targets, systems, nose camera</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ka52-screens.webp" width="2000" height="959" alt="" loading="lazy"></button></figure>
-            <figure class="window clip clip-f"><figcaption class="window-titlebar"><span class="window-title" id="ka52-warning-title" data-t="clip.warning">Ka-52, with sound: a radar has found it, then a missile comes</span></figcaption><video controls playsinline preload="none" poster="/img/mods/ka52-warning.webp" width="1920" height="1080" aria-labelledby="ka52-warning-title">
-                <source src="/video/ka52-warning.webm" type='video/webm; codecs="av01.0.08M.10, opus"'>
-                <source src="/video/ka52-warning.mp4" type="video/mp4">
-            </video></figure>
-            <figure class="window shot shot-h"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.hud">Ka-52: HUD in its night colour</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ka52-hud.webp" width="1920" height="1080" alt="" loading="lazy"></button></figure>
-            <figure class="window shot shot-b"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.mi24">Mi-24: cross and range arc on the glass</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/mi24-sight.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
-            <figure class="window shot shot-c"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ah64">AH-64D: aiming cross in front of the eye</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-sight.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
-            <figure class="window shot shot-d"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.gunner">Ka-52 gunner: target held by the camera</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ka52-gunner.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+            </div>
+            <div class="clips">
+                <figure class="window clip"><figcaption class="window-titlebar"><span class="window-title" id="howto-ka52-radar-title" data-t="clip.kaRadar">Ka-52, pilot: radar, targets and marks</span></figcaption><video controls playsinline preload="none" poster="/img/mods/howto-ka52-radar.webp" width="1920" height="1080" aria-labelledby="howto-ka52-radar-title">
+                    <source src="/video/howto-ka52-radar.webm" type='video/webm; codecs="av01.0.08M.10, opus"'>
+                    <source src="/video/howto-ka52-radar.mp4" type="video/mp4">
+                </video><div class="clip-text">
+                    <ol>
+                        <li><kbd>NUM 0</kbd> <span data-t="karadar.1">to the screens, and back</span></li>
+                        <li><kbd>NUM *</kbd> <span data-t="karadar.2">one scan, then the radar is off again</span></li>
+                        <li><kbd>Shift + R</kbd> <span data-t="karadar.3">the radar stays on, each further press changes its range</span></li>
+                        <li><kbd>Shift + C</kbd> <span data-t="karadar.4">takes the target nearest to where you look, then the next; the camera turns to it</span></li>
+                        <li><kbd>NUM +</kbd> <span data-t="karadar.5">held: the camera zooms in</span></li>
+                        <li><kbd>NUM 1</kbd> <span data-t="karadar.6">mark: hostile</span></li>
+                        <li><kbd>NUM 3</kbd> <span data-t="karadar.7">mark: friendly; the same key again takes a mark away</span></li>
+                        <li><kbd>NUM /</kbd> <span data-t="karadar.8">mark: unknown</span></li>
+                        <li><kbd>NUM 9</kbd> <span data-t="karadar.9">next page on the right screen, here the map with the same marks</span></li>
+                        <li><kbd>Shift + R</kbd> <span data-t="karadar.10">held: radar off, hollow squares show where it last saw the vehicles</span></li>
+                    </ol>
+                </div></figure>
+                <figure class="window clip"><figcaption class="window-titlebar"><span class="window-title" id="howto-ka52-rockets-title" data-t="clip.kaRockets">Ka-52, pilot: rockets without and then with the fire lock</span></figcaption><video controls playsinline preload="none" poster="/img/mods/howto-ka52-rockets.webp" width="1920" height="1080" aria-labelledby="howto-ka52-rockets-title">
+                    <source src="/video/howto-ka52-rockets.webm" type='video/webm; codecs="av01.0.08M.10, opus"'>
+                    <source src="/video/howto-ka52-rockets.mp4" type="video/mp4">
+                </video><div class="clip-text">
+                    <ol>
+                        <li><kbd>Shift + C</kbd> <span data-t="karocket.1">takes a target: the small circle with a cross shows where it is</span></li>
+                        <li><kbd>1</kbd> <span data-t="karocket.2">selects the rockets: the circle with a dot shows where they would land now</span></li>
+                        <li><kbd>Shift + V</kbd> <span data-t="karocket.3">how many fly at once</span></li>
+                        <li><kbd>Shift + B</kbd> <span data-t="karocket.4">fire lock on: as long as the rockets would miss, they wait, and the sight shows an X</span></li>
+                        <li><kbd data-t="key.left">Left mouse button</kbd> <span data-t="karocket.5">held while you turn the nose: once the dot lies on the cross, the rockets fly by themselves</span></li>
+                    </ol>
+                    <p data-t="karocket.note">Without the fire lock the rockets fly as soon as you press, even past the target: the film shows that before step 4. When the game starts, the lock is off. The keys 1 and Shift + V belong to WCS.</p>
+                </div></figure>
+                <figure class="window clip clip-row"><figcaption class="window-titlebar"><span class="window-title" id="howto-ka52-gunner-title" data-t="clip.kaGunner">Ka-52, gunner: camera, heat picture and cannon</span></figcaption><video controls playsinline preload="none" poster="/img/mods/howto-ka52-gunner.webp" width="1920" height="1080" aria-labelledby="howto-ka52-gunner-title">
+                    <source src="/video/howto-ka52-gunner.webm" type='video/webm; codecs="av01.0.08M.10, opus"'>
+                    <source src="/video/howto-ka52-gunner.mp4" type="video/mp4">
+                </video><div class="clip-text">
+                    <ol>
+                        <li><kbd data-t="key.right">Right mouse button</kbd> <span data-t="kagun.1">opens the camera and closes it</span></li>
+                        <li><kbd>NUM *</kbd> <span data-t="kagun.2">held: radar on, yellow corners show the vehicles it has found</span></li>
+                        <li><kbd>NUM +</kbd> <kbd>NUM −</kbd> <span data-t="kagun.3">zoom in and out</span></li>
+                        <li><kbd data-t="key.space">Space</kbd> <span data-t="kagun.4">on the ground: the camera stays on that place, pressed again it lets go</span></li>
+                        <li><kbd data-t="key.space">Space</kbd> <span data-t="kagun.5">on a vehicle: the camera follows it</span></li>
+                        <li><kbd>N</kbd> <span data-t="kagun.6">heat picture and back, unless the server forbids it</span></li>
+                        <li><kbd>Shift + B</kbd> <span data-t="kagun.7">fire lock on</span></li>
+                        <li><kbd data-t="key.left">Left mouse button</kbd> <span data-t="kagun.8">held: the cannon fires when it would hit, distance and lead are set for you</span></li>
+                        <li><kbd>Shift + C</kbd> <span data-t="kagun.9">the camera turns to the next target; key 1 selects the shells for armour</span></li>
+                    </ol>
+                    <p data-t="kagun.reach">A yellow X means that the cannon waits. It only reaches 2.5° to the left and 9° to the right, beyond that the pilot has to turn the nose. In this film a test script does it.</p>
+                    <p data-t="kagun.whose">From WCS: the camera, its zoom and heat picture, following with Space and the choice of weapon. From this mod: the radar in the camera, the fire lock, and distance and lead that are set all the time.</p>
+                </div></figure>
+            </div>
         </section>
 
         <section class="space space-air" id="air-defence" data-name="air-defence">

@@ -203,25 +203,25 @@ body.mods {
 }
 
 @media (min-width: 1000px) {
-    .space-sight,
+    .tiles-sight,
     .space-trailer .tiles {
         grid-template-rows: minmax(0, 1.75fr) minmax(0, 1fr);
     }
 
-    .space-sight {
+    .tiles-sight {
         grid-template-columns: minmax(430px, 0.95fr) 1fr 1fr;
         grid-template-rows: minmax(0, 1.45fr) auto minmax(0, 1fr) minmax(0, 1fr);
         grid-template-areas: "text a a" "text f f" "text h b" "text c d";
-        min-height: max(1640px, 122vw);
+        min-height: calc(max(1640px, 122vw) - 2 * var(--gap));
     }
 
-    .space-sight .readme-body,
+    .tiles-sight .readme-body,
     .space-air .readme-body {
         position: sticky;
         top: var(--bar);
     }
 
-    .mods .space-sight .readme,
+    .mods .tiles-sight .readme,
     .mods .space-air .readme {
         overflow: visible;
     }
@@ -256,6 +256,17 @@ body.mods {
     .clips {
         grid-template-columns: 1fr 1fr;
     }
+
+    /* the last of an odd number of films has a row for itself, with its words beside it */
+    .clips .clip-row {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto 1fr;
+    }
+
+    .clip-row figcaption { grid-column: 1 / -1; }
+    .clip-row .clip-text { align-content: start; }
 
     .space-deck {
         grid-template-columns: 1.5fr minmax(430px, 0.95fr);
@@ -573,9 +584,36 @@ body.mods {
     line-height: 1.55;
 }
 
-.clip-text p {
+.clip-text p,
+.clip-text li {
     max-width: 78ch;
     text-wrap: pretty;
+}
+
+/* its steps, with the keys they need */
+.clip-text ol {
+    padding-left: 3.4ch;
+}
+
+.clip-text li + li {
+    margin-top: 5px;
+}
+
+.clip-text ol + p {
+    margin-top: 6px;
+}
+
+.clip-text li::marker {
+    color: var(--accent);
+}
+
+.clip-text kbd {
+    padding: 1px 6px;
+    font: inherit;
+    font-size: 13px;
+    white-space: nowrap;
+    background: var(--darker-background);
+    border: 1px solid var(--card-border);
 }
 
 /* ------------------------------------------------------------------- deck */
@@ -678,7 +716,7 @@ body.mods {
         aspect-ratio: 16 / 9;
     }
 
-    .space-sight,
+    .tiles-sight,
     .space-air,
     .space-trailer .tiles {
         grid-template-columns: 1fr 1fr;
@@ -687,9 +725,9 @@ body.mods {
     .space-air > .readme,
     .space-air > .shot-e,
     .space-air > .clip-g,
-    .space-sight > .readme,
-    .space-sight > .shot-a,
-    .space-sight > .clip-f,
+    .tiles-sight > .readme,
+    .tiles-sight > .shot-a,
+    .tiles-sight > .clip-f,
     .space-trailer .tiles > .readme,
     .space-trailer .tiles > .clip,
     .space-trailer .tiles > .shot-a {
