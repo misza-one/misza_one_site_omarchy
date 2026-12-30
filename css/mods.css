@@ -564,6 +564,20 @@ body.mods {
     background: #000;
 }
 
+/* what happens in a film, in a few words under it */
+.clip-text {
+    display: grid;
+    gap: 6px;
+    padding: 14px 16px 16px;
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.clip-text p {
+    max-width: 78ch;
+    text-wrap: pretty;
+}
+
 /* ------------------------------------------------------------------- deck */
 
 .deck-body {
