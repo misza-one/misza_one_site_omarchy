@@ -239,6 +239,13 @@ body.mods {
         min-height: calc(100svh - var(--bar) - 2 * var(--gap));
     }
 
+    .space-trailer .tiles-road {
+        grid-template-areas: "text film film" "text a a" "text b c";
+        grid-template-rows: auto minmax(24vw, 1.25fr) minmax(16vw, 1fr);
+    }
+
+    .tiles-road .clip { grid-area: film; }
+
     .clips {
         grid-template-columns: 1fr 1fr;
     }
@@ -267,6 +274,14 @@ body.mods {
     .shot-c { grid-area: c; }
     .shot-d { grid-area: d; }
     .shot-h { grid-area: h; }
+}
+
+@media (min-width: 1800px) {
+    .space-trailer .tiles-road {
+        grid-template-columns: minmax(430px, 0.95fr) repeat(3, 0.667fr);
+        grid-template-areas: "text film film film" "text a b c";
+        grid-template-rows: auto minmax(14.2vw, 1fr);
+    }
 }
 
 /* ------------------------------------------------------------------- text */
@@ -513,6 +528,17 @@ body.mods {
     min-width: 0;
 }
 
+/* the caption of a film that has a row for itself may be a whole sentence */
+.tiles-road .clip .window-titlebar {
+    height: auto;
+    min-height: 30px;
+    padding: 5px 12px;
+}
+
+.tiles-road .clip .window-title {
+    white-space: normal;
+}
+
 .clip video {
     display: block;
     width: 100%;
@@ -626,6 +652,7 @@ body.mods {
     .space-sight > .readme,
     .space-sight > .shot-a,
     .space-trailer .tiles > .readme,
+    .space-trailer .tiles > .clip,
     .space-trailer .tiles > .shot-a {
         grid-column: 1 / -1;
     }
