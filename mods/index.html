@@ -59,7 +59,7 @@
                     <p data-t="intro">I fly helicopters in Arma Reforger and build what I miss there: sights modelled on the real ones, air defence that needs supplies, heavy trailers to bring them, and a Stream Deck that knows what you are sitting in.</p>
                     <ul class="list">
                         <li><a href="#sight"><b>Miszacopter Mods</b><span data-t="sight.short">sights, radar and cockpit screens</span></a></li>
-                        <li><a href="#air-defence"><b>Air Defence</b><span data-t="air.short">posts with Igla and Stinger, batteries S-125 and HAWK</span></a></li>
+                        <li><a href="#air-defence"><b>Misza's Air Defence</b><span data-t="air.short">posts with Igla and Stinger, batteries S-125 and HAWK</span></a></li>
                         <li><a href="#garage"><b>Misza's Garage</b><span data-t="trailer.short">two heavy trailers and the trucks that pull them</span></a></li>
                         <li><a href="#deck"><b>Vehicle Deck</b><span data-t="deck.short">Stream Deck for every vehicle</span></a></li>
                         <li><a href="#server-rules"><b>Misza's Server Rules</b><span data-t="rules.short">prices, limits and supplies for Conflict servers</span></a></li>
@@ -118,24 +118,27 @@
         <section class="space space-air" id="air-defence" data-name="air-defence">
             <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.battery">S-125 battery: launcher, generator, radar, cabin</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/s125-battery.webp" width="2000" height="1125" alt="" loading="lazy"></button></figure>
             <figure class="window shot shot-b"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.hawk">HAWK battery: launcher, generator, radar, cabin</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/hawk-battery.webp" width="2000" height="1125" alt="" loading="lazy"></button></figure>
+            <figure class="window shot shot-e"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.far">The S-125 from 4.5 km, in the heat picture of the Ka-52's gunner at 18.5×</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/s125-far.webp" width="1860" height="1125" alt="" loading="lazy"></button></figure>
             <article class="window readme">
                 <div class="window-titlebar"><span class="window-title">~/mods/air-defence</span></div>
                 <div class="readme-body">
-                    <h2>Air Defence</h2>
+                    <h2>Misza's Air Defence</h2>
                     <p class="lead" data-t="air.lead">Air defence that your side builds, and has to keep supplied.</p>
-                    <p data-t="air.text">Two mods, because not every server wants bots: Air Defence Post has soldiers, Air Defence Battery works without them. Both are built from the construction truck, so they can stand wherever it can drive. Without supplies the radar stops and no new missiles arrive.</p>
+                    <p data-t="air.text">Two mods, because not every server wants bots: Posts has soldiers, Batteries works without them. Both are built at a base or from the construction truck, so they can stand wherever it can drive. Without supplies the radar stops and no new missiles arrive.</p>
                     <ul>
-                        <li data-t="air.1">Air Defence Post, 400 supplies: a radar, a store and four soldiers, on the Soviet side with Igla, on the American one with Stinger. The radar tells them where to look.</li>
-                        <li data-t="air.2">Air Defence Battery, 1,500 supplies: radar, store and a launcher that fires by itself, the S-125 with four missiles or the HAWK with three.</li>
-                        <li data-t="air.3">Hills, woods and flying low hide you from the radar. Every part can be destroyed.</li>
+                        <li data-t="air.1">Posts, 400 supplies: a radar, a store and four soldiers, on the Soviet side with Igla, on the American one with Stinger. The radar tells them where to look.</li>
+                        <li data-t="air.2">Batteries, 1,500 supplies: radar, store and a launcher that fires by itself, the S-125 with four missiles or the HAWK with three.</li>
+                        <li data-t="air.3">Behind hills and woods, and lower than 25 m, the radar does not see you. It also guides the missiles of the batteries: flares do not help against those, a hill does. Every part can be destroyed.</li>
                         <li data-t="air.4">Kills count for the player who built the position.</li>
                         <li data-t="air.5">Prices, limits, the use of supplies and each function can be set in a file on the server.</li>
                     </ul>
                     <dl>
-                        <dt data-t="needs">Needs</dt><dd>WCS Armaments</dd>
+                        <dt data-t="needs">Needs</dt><dd data-t="air.needs">WCS Armaments and my Core, both are loaded along with it</dd>
+                        <dt data-t="server">Multiplayer</dt><dd data-t="air.server">the server has to run them</dd>
                         <dt data-t="air.side">Sides</dt><dd data-t="air.sides">Soviet with Igla and S-125, American with Stinger and HAWK; same ranges and costs</dd>
+                        <dt data-t="get">Download</dt><dd><a href="https://reforger.armaplatform.com/workshop/6469A303B934D800" rel="noopener">Miszas Air Defence - Posts</a><br><a href="https://reforger.armaplatform.com/workshop/6469A303B934DE00" rel="noopener">Miszas Air Defence - Batteries</a><br><a href="https://reforger.armaplatform.com/workshop/6469A303B934DD00" rel="noopener">Miszas Air Defence - Core</a><br><span data-t="air.test">(Arma Reforger Workshop, test versions)</span></dd>
                     </dl>
-                    <p class="quiet" data-t="air.note">Both batteries and the radar of the Stinger post are my own models, measured from photos; the generators are partly guessed. Ranges, times and prices are chosen for the game.</p>
+                    <p class="quiet" data-t="air.note">Both batteries and the radar of the Stinger post are my own models, measured from photos; the generators are partly guessed. The Igla post uses an airfield radar of the game. The real radar of the S-125 does not search by itself, here it does. Ranges, times and prices are chosen for the game.</p>
                 </div>
             </article>
             <figure class="window shot shot-c"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.post">Igla post</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/igla-post.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>

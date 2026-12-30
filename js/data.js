@@ -52,7 +52,8 @@
             url: '/mods/',
             items: [
                 { name: 'Miszacopter Mods', id: 'sight', description: 'sights, radar and cockpit screens for the WCS helicopters', workshop: 'https://reforger.armaplatform.com/workshop/6469A303B9334678' },
-                { name: 'Air Defence', id: 'air-defence', description: 'posts with Igla and Stinger, batteries S-125 and HAWK' },
+                { name: "Misza's Air Defence: Posts", id: 'air-defence', description: 'a radar and four soldiers with Igla or Stinger', workshop: 'https://reforger.armaplatform.com/workshop/6469A303B934D800', listed: "Miszas Air Defence - Posts" },
+                { name: "Misza's Air Defence: Batteries", id: 'air-defence', description: 'S-125 and HAWK, without soldiers', workshop: 'https://reforger.armaplatform.com/workshop/6469A303B934DE00', listed: "Miszas Air Defence - Batteries" },
                 { name: "Misza's Garage", id: 'garage', description: 'ground vehicles: two heavy trailers and the trucks that pull them', workshop: 'https://reforger.armaplatform.com/workshop/6469A303B9360000', listed: "Miszas Garage" },
                 { name: 'Vehicle Deck', id: 'deck', description: 'Stream Deck that follows the vehicle and the seat', workshop: 'https://reforger.armaplatform.com/workshop/6469A303B934F000' },
                 { name: "Misza's Server Rules", id: 'server-rules', description: 'prices, limits and supplies for Conflict servers', workshop: 'https://reforger.armaplatform.com/workshop/6469A303B9370000', listed: "Miszas Server Rules" }

@@ -228,9 +228,9 @@ body.mods {
 
     .space-air {
         grid-template-columns: 1fr 1fr minmax(430px, 0.95fr);
-        grid-template-areas: "a a text" "b b text" "c d text";
-        grid-template-rows: minmax(0, 1.9fr) minmax(0, 1.9fr) minmax(0, 1fr);
-        min-height: max(1240px, 96vw);
+        grid-template-areas: "a a text" "b b text" "e e text" "c d text";
+        grid-template-rows: repeat(3, minmax(0, 1.9fr)) minmax(0, 1fr);
+        min-height: max(1720px, 134vw);
     }
 
     .space-trailer .tiles {
@@ -273,6 +273,7 @@ body.mods {
     .shot-b { grid-area: b; }
     .shot-c { grid-area: c; }
     .shot-d { grid-area: d; }
+    .shot-e { grid-area: e; }
     .shot-h { grid-area: h; }
     .clip-f { grid-area: f; }
 }
@@ -424,6 +425,12 @@ body.mods {
     height: auto;
     aspect-ratio: 16 / 9;
     object-fit: cover;
+}
+
+/* the display of a sight is shown whole */
+.shot-e .shot-open img {
+    object-fit: contain;
+    background: #000;
 }
 
 .shot:hover {
@@ -650,6 +657,7 @@ body.mods {
     }
 
     .space-air > .readme,
+    .space-air > .shot-e,
     .space-sight > .readme,
     .space-sight > .shot-a,
     .space-sight > .clip-f,
