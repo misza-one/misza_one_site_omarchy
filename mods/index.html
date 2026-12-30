@@ -60,7 +60,7 @@
                     <ul class="list">
                         <li><a href="#sight"><b>Miszacopter Mods</b><span data-t="sight.short">sights, radar and cockpit screens</span></a></li>
                         <li><a href="#air-defence"><b>Misza's Air Defence</b><span data-t="air.short">posts with Igla and Stinger, batteries S-125 and HAWK</span></a></li>
-                        <li><a href="#garage"><b>Misza's Garage</b><span data-t="trailer.short">two heavy trailers and the trucks that pull them</span></a></li>
+                        <li><a href="#garage"><b>Misza's Garage</b><span data-t="trailer.short">heavy trailers, their trucks, and a ZIL-131 that pulls with ten wheels</span></a></li>
                         <li><a href="#deck"><b>Vehicle Deck</b><span data-t="deck.short">Stream Deck for every vehicle</span></a></li>
                         <li><a href="#server-rules"><b>Misza's Server Rules</b><span data-t="rules.short">prices, limits and supplies for Conflict servers</span></a></li>
                     </ul>
@@ -152,7 +152,7 @@
                     <div class="window-titlebar"><span class="window-title">~/mods/miszas-garage</span></div>
                     <div class="readme-body">
                         <h2>Misza's Garage</h2>
-                        <p class="lead" data-t="trailer.lead">One mod for my ground vehicles. For now two heavy trailers, and the trucks that pull them.</p>
+                        <p class="lead" data-t="trailer.lead">One mod for my ground vehicles: two heavy trailers, the trucks that pull them, and a ZIL-131 with a powered semi-trailer.</p>
                         <p data-t="trailer.text">The American M1076 with sideboards takes 4,500 supplies, the Soviet SZAP-83053 4,800, about three times as much as the truck in front. Both are my own models, made from manuals, factory drawings and photos. Every Ural-4320 and M923A1 can pull either of them. Up to version 0.9.0 the mod was called Cargo Trailer.</p>
                         <ul>
                             <li data-t="trailer.1">Coupled by hand: open the hook, back up to the drawbar, close it. Chains, air lines and lights are then connected.</li>
@@ -162,14 +162,14 @@
                             <li data-t="trailer.5">Tyre pressure is set from the cab. On grass less air gives about a third more grip, as army tests measured, and the trucks climb slopes on which full tyres spin.</li>
                             <li data-t="trailer.7">The brakes use up compressed air. When the M923A1 runs out of it, its spring brakes lock the wheels until the engine has pumped up more, or until you push the emergency knob.</li>
                             <li data-t="trailer.6">Damage shows on the dashboard. With a hole in the radiator the engine overheats and seizes in the end.</li>
-                            <li data-t="trailer.4">Ordered in Conflict at the heavy vehicle depot: the M1076 on the American side for 150 supplies, the SZAP-83053 on the Soviet side for 160.</li>
+                            <li data-t="trailer.4">Ordered in Conflict at the heavy vehicle depot: the M1076 on the American side for 150 supplies, the SZAP-83053 on the Soviet side for 160. A Game Master finds them among the vehicles and with the search.</li>
                         </ul>
                         <dl>
                             <dt data-t="needs">Needs</dt><dd data-t="trailer.needs">no other mod</dd>
                             <dt data-t="server">Multiplayer</dt><dd data-t="sight.server">the server has to run it</dd>
                             <dt data-t="get">Download</dt><dd><a href="https://reforger.armaplatform.com/workshop/6469A303B9360000" rel="noopener">Miszas Garage</a> <span data-t="get.test">(Arma Reforger Workshop, test version)</span></dd>
                         </dl>
-                        <p class="quiet" data-t="trailer.note">In reality a PLS truck pulls the M1076, not an M923A1, and the tyre panel belongs to the later M923A2.</p>
+                        <p class="quiet" data-t="trailer.note">In reality a PLS truck pulls the M1076, not an M923A1, and the tyre panel belongs to the later M923A2. Made and tested on a PC with mouse and keyboard: nobody has tried it on a console or with a gamepad yet.</p>
                     </div>
                 </article>
                 <figure class="window clip"><figcaption class="window-titlebar"><span class="window-title" id="trailer-road-title" data-t="clip.road">An ordinary road on Everon: M923A1 with an M1076 uphill, Ural with a SZAP-83053 downhill, both trailers full</span></figcaption><video controls playsinline preload="none" poster="/img/mods/trailer-road.webp" width="1920" height="1080" aria-labelledby="trailer-road-title">
@@ -197,6 +197,28 @@
                     <source src="/video/trailer-seized.webm" type='video/webm; codecs="av01.0.08M.10, opus"'>
                     <source src="/video/trailer-seized.mp4" type="video/mp4">
                 </video></figure>
+            </div>
+            <div class="tiles tiles-zil" id="zil-131">
+                <article class="window readme">
+                    <div class="window-titlebar"><span class="window-title">~/mods/miszas-garage/zil-131</span></div>
+                    <div class="readme-body">
+                        <h3 data-t="zil.title">ZIL-131 with a powered semi-trailer</h3>
+                        <p data-t="zil.text">A Soviet road train of the eighties, set 6009: a ZIL-131 tractor with the semi-trailer BAZ-9951. It carries 3,400 supplies, and all ten wheels pull.</p>
+                        <ul>
+                            <li data-t="zil.1">On a wet meadow the full train gets stuck at 20 percent with its rear axles alone. With all ten wheels it climbs 26.</li>
+                            <li data-t="zil.2">V switches on the front axle and both axles of the trailer. Above 18 km/h the trailer lets go, below 15 it pulls again.</li>
+                            <li data-t="zil.3">Coupled by hand: open the fifth wheel, back up under the trailer until the kingpin snaps in, connect the lines, raise the legs.</li>
+                            <li data-t="zil.4">Ordered in Conflict on the Soviet side: the tractor for 150 supplies, the semi-trailer for 140. A Game Master finds both with the search.</li>
+                        </ul>
+                        <p class="quiet" data-t="zil.note">Made after manuals and a film of a real one that carried 11.4 t; the works allowed 7.4 t. The gearbox beside the fifth wheel, the chart on the neck and the number plates are made up. The trailer of the real one drove only in the lowest gears, here it does in every gear. The engine gets help when it pulls away. What you hear is not a ZIL: the sound is put together from free recordings (CC0) of a fire truck, a tank and a car.</p>
+                    </div>
+                </article>
+                <figure class="window clip"><figcaption class="window-titlebar"><span class="window-title" id="zil-meadow-title" data-t="clip.zil">ZIL-131 on a wet meadow: 6x4 slides back, 10x10 climbs</span></figcaption><video controls playsinline preload="none" poster="/img/mods/zil-meadow.webp" width="1920" height="1080" aria-labelledby="zil-meadow-title">
+                    <source src="/video/zil-meadow.webm" type='video/webm; codecs="av01.0.08M.10, opus"'>
+                    <source src="/video/zil-meadow.mp4" type="video/mp4">
+                </video></figure>
+                <figure class="window shot shot-b"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.zil">ZIL-131 with a full semi-trailer</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/zil-front.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+                <figure class="window shot shot-c"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.zilCab">Cab of the ZIL-131</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/zil-cab.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
             </div>
             <div class="window readme howto">
                 <div class="window-titlebar"><span class="window-title">~/mods/miszas-garage/howto</span></div>

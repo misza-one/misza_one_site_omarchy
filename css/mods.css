@@ -246,6 +246,13 @@ body.mods {
 
     .tiles-road .clip { grid-area: film; }
 
+    .space-trailer .tiles-zil {
+        grid-template-rows: auto minmax(20.4vw, 1fr);
+        min-height: 0;
+    }
+
+    .tiles-zil .clip { grid-area: a; }
+
     .clips {
         grid-template-columns: 1fr 1fr;
     }
