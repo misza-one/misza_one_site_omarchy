@@ -62,7 +62,7 @@
 
     const seen = new IntersectionObserver((entries) => {
         for (const e of entries) if (e.isIntersecting) here(e.target.id);
-    }, { rootMargin: '-45% 0px -54% 0px' });
+    }, { rootMargin: '-30% 0px -69% 0px' });
     for (const s of spaces) seen.observe(s);
     here('top');
 
@@ -129,17 +129,17 @@
     // ----------------------------------------------------------------- clips
 
     // One film at a time. A browser goes on fetching a film that is only paused, and all of them share one connection: after
-    // three large ones the next would wait ten seconds. So the others let go of theirs, and later go on where they were.
-    const films = [...document.querySelectorAll('video')];
-    for (const film of films) {
+    // three large ones the next would wait ten seconds. So the one before lets go of its own, and later goes on where it was.
+    let running = null;
+    for (const film of document.querySelectorAll('video')) {
         film.addEventListener('play', () => {
-            for (const other of films) {
-                if (other === film || !(other.readyState || other.networkState === other.NETWORK_LOADING)) continue;
-                const time = other.ended ? 0 : other.currentTime;
-                other.pause();
-                other.load();
-                if (time) other.addEventListener('loadedmetadata', () => { other.currentTime = time; }, { once: true });
-            }
+            const other = running;
+            running = film;
+            if (!other || other === film) return;
+            const time = other.ended ? 0 : other.currentTime;
+            other.pause();
+            other.load();
+            if (time) other.addEventListener('loadedmetadata', () => { other.currentTime = time; }, { once: true });
         });
     }
 

@@ -72,7 +72,7 @@
         const { out, esc, link } = ctx;
         out([
             { text: 'arma reforger mods', class: 'section' },
-            { html: '  <span class="t-dim">in development; what has a workshop link is there as a test version</span>' },
+            { html: '  <span class="t-dim">in development; the workshop has test versions</span>' },
             { text: '' }
         ]);
         for (const m of D.mods.items) {

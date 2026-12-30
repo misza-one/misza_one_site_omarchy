@@ -408,6 +408,17 @@ body.mods {
     color: var(--quiet);
 }
 
+/* a caption that is too long for its window goes on in a second line */
+.mods figcaption.window-titlebar {
+    height: auto;
+    min-height: 30px;
+    padding: 5px 12px;
+}
+
+.mods figcaption .window-title {
+    white-space: normal;
+}
+
 .shot-open {
     flex: 1;
     display: block;
@@ -441,7 +452,8 @@ body.mods {
     outline-offset: -4px;
 }
 
-@media (min-width: 1000px) {
+/* the picture fills its window, also beside one whose caption has two lines */
+@media (min-width: 640px) {
     .space .shot-open img {
         position: absolute;
         inset: 0;
@@ -534,17 +546,6 @@ body.mods {
     display: grid;
     gap: var(--gap);
     min-width: 0;
-}
-
-/* the caption of a film that has a row for itself may be a whole sentence */
-.tiles-road .clip .window-titlebar {
-    height: auto;
-    min-height: 30px;
-    padding: 5px 12px;
-}
-
-.tiles-road .clip .window-title {
-    white-space: normal;
 }
 
 .clip video {
@@ -650,6 +651,11 @@ body.mods {
 }
 
 @media (min-width: 640px) and (max-width: 999px) {
+    .space .shot-open {
+        flex: 1 0 auto;
+        aspect-ratio: 16 / 9;
+    }
+
     .space-sight,
     .space-air,
     .space-trailer .tiles {
@@ -701,16 +707,6 @@ body.mods {
 
     .mods .window {
         border: 1px solid var(--card-border);
-    }
-
-    .mods figcaption.window-titlebar {
-        height: auto;
-        min-height: 30px;
-        padding: 5px 12px;
-    }
-
-    .mods figcaption .window-title {
-        white-space: normal;
     }
 
     .wallpaper {
