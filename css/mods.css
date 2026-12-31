@@ -677,7 +677,9 @@ body.mods {
     color: var(--quiet);
 }
 
-.foot p:first-child {
+.foot-words {
+    display: grid;
+    gap: 8px;
     max-width: 75ch;
 }
 
