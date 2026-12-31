@@ -91,8 +91,8 @@
                             <li data-t="sight.1">Fire lock: hold the trigger, and the weapon waits until the shot would hit.</li>
                             <li data-t="sight.2">Ka-52: radar, moving map, nose camera with thermal view, defence and systems pages on the cockpit screens.</li>
                             <li data-t="sight.5">Ka-52: when a missile comes, the defence page opens by itself. A tone and a Russian voice tell you from where, and which missile it is. They also warn you when the radar of my air defence mods has found you.</li>
-                            <li data-t="sight.7">AH-64D: weapons, warnings, radar and map on the pilot's two screens, with an English voice.</li>
-                            <li data-t="sight.3">In the Ka-52 pilot and gunner share the radar and their marks, and each has a target of their own.</li>
+                            <li data-t="sight.7">AH-64D: weapons, warnings, radar and map on the screens of pilot and gunner, a display in the pilot's helmet, and an English voice.</li>
+                            <li data-t="sight.3">Pilot and gunner share the radar and their marks, and each has a target of their own.</li>
                             <li data-t="sight.4">The gunner's cannon sets range and lead by itself.</li>
                             <li data-t="sight.6">Above 1080p the gunner's camera is drawn at half resolution for as long as a strong zoom costs too many frames.</li>
                         </ul>
@@ -113,29 +113,33 @@
                 </video></figure>
                 <figure class="window shot shot-h"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.hud">Ka-52: HUD in its night colour</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ka52-hud.webp" width="1920" height="1080" alt="" loading="lazy"></button></figure>
                 <figure class="window shot shot-b"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.mi24">Mi-24: cross and range arc on the glass</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/mi24-sight.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
-                <figure class="window shot shot-c"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ah64">AH-64D: aiming cross in front of the eye</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-sight.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+                <figure class="window shot shot-c"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ah64">AH-64D: display in the pilot's helmet</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-sight.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
                 <figure class="window shot shot-d"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.gunner">Ka-52 gunner: target held by the camera</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ka52-gunner.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
             </div>
             <div class="tiles tiles-ah64" id="ah-64">
                 <article class="window readme">
                     <div class="window-titlebar"><span class="window-title">~/mods/miszacopter-mods/ah-64d</span></div>
                     <div class="readme-body">
-                        <h3 data-t="ah.title">AH-64D: four pages for the pilot</h3>
-                        <p data-t="ah.text">The two screens in front of the pilot work, with the pages of the real AH-64D: weapons, warnings, radar and map. They come on with the engines.</p>
+                        <h3 data-t="ah.title">AH-64D: screens for the pilot and the gunner</h3>
+                        <p data-t="ah.text">The two screens in front of the pilot and the three in front of the gunner work, with the pages of the real AH-64D. They come on with the engines, and each page of your seat can stand on any of its screens.</p>
                         <ul>
                             <li data-t="ah.1">WPN: what hangs under the wings, how much of it is left, how many rockets leave at once, and the fire lock.</li>
-                            <li data-t="ah.2">ASE: which radars follow you, and where a missile comes from. The left screen turns to this page by itself, and back again.</li>
+                            <li data-t="ah.2">ASE: which radars follow you, and where a missile comes from. The pilot's left screen turns to this page by itself, and back again.</li>
                             <li data-t="ah.3">FCR: the radar looks 90 degrees ahead, 2, 4 or 8 km far, and tells wheels, tracks, air defence and helicopters apart. It sits in the dome above the rotor: stay behind a hill and let only the dome look over it.</li>
                             <li data-t="ah.4">TSD: a map with your nose always up. What you have marked gets a number, and a launcher marked as hostile a red ring of 6 km, as far as it reaches.</li>
+                            <li data-t="ah.7">TADS: the gunner sees the picture of the sight between the grips, without leaving the cockpit: heat or television, with the distance of the laser. Shift + C turns it to the next target of the radar.</li>
+                            <li data-t="ah.8">FLT: an artificial horizon with heading, speed, heights, climb and slip, for when you cannot see the ground.</li>
+                            <li data-t="ah.9">With a pilot's helmet on, the pilot sees heading, speed and height, where the helicopter is really going, the target, and a tall I where the rockets will land. The picture follows your speed: an artificial horizon in fast flight, near the hover a line that shows where you drift and how fast.</li>
                             <li data-t="ah.5">An English voice says “Radar tracking” when a radar of my air defence mods has found you, “Radar launch” when the battery fires, and “Missile, missile” with the hour, if the direction is known.</li>
-                            <li data-t="ah.6">The keys are those of the Ka-52, below: NUM 7 and NUM 9 change the pages, NUM 0 looks straight at the screens.</li>
+                            <li data-t="ah.6">The keys are those of the Ka-52, below: NUM 7 and NUM 9 change the pages, NUM 5 the one on the gunner's middle screen, NUM 0 looks straight at the screens.</li>
                         </ul>
-                        <p class="quiet" data-t="ah.note">The pages follow a guide to a flight simulator, not a military manual. My additions: the red arc with MISSILE, the number of flares, the ranges of 2 and 4 km, the memory and the colours of the radar, and what the map takes from the soldier's map. So far only the pilot has these pages, the gunner keeps the screens of WCS. Without the dome there is no radar.</p>
+                        <p class="quiet" data-t="ah.note">The pages follow a guide to a flight simulator, the helmet a public manual of the AH-64A. My additions: the red arc with MISSILE, the number of flares, the ranges of 2 and 4 km, the memory and the colours of the radar, the yellow corners around the target of the other seat, and what the map takes from the soldier's map. In the real helmet the tall I tells where to steer, and a switch changes the picture. Without the dome there is no radar.</p>
                     </div>
                 </article>
                 <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ahScreens">AH-64D: radar with marked targets, and the map</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-screens.webp" width="2000" height="960" alt="" loading="lazy"></button></figure>
                 <figure class="window shot shot-b"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ahAse">AH-64D: a missile comes</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-ase.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
                 <figure class="window shot shot-c"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ahCockpit">AH-64D: the pilot's cockpit</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-cockpit.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+                <figure class="window shot shot-d"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ahGunner">AH-64D: the gunner's three screens</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-gunner.webp" width="2000" height="960" alt="" loading="lazy"></button></figure>
             </div>
             <div class="window readme howto" id="ka-52">
                 <div class="window-titlebar"><span class="window-title">~/mods/miszacopter-mods/howto</span></div>
@@ -378,6 +382,7 @@
                         <button type="button" data-seat="ka52-pilot" aria-pressed="true" data-t="seat.ka52p">Ka-52, pilot</button>
                         <button type="button" data-seat="ka52-gunner" aria-pressed="false" data-t="seat.ka52g">Ka-52, gunner</button>
                         <button type="button" data-seat="ah64-pilot" aria-pressed="false" data-t="seat.ah64p">AH-64D, pilot</button>
+                        <button type="button" data-seat="ah64-gunner" aria-pressed="false" data-t="seat.ah64g">AH-64D, gunner</button>
                         <button type="button" data-seat="lav25-driver" aria-pressed="false" data-t="seat.lavd">LAV-25, driver</button>
                         <button type="button" data-seat="lav25-gunner" aria-pressed="false" data-t="seat.lavg">LAV-25, gunner</button>
                         <button type="button" data-seat="ural-trailer" aria-pressed="false" data-t="seat.ural">Ural-4320 with trailer</button>
@@ -403,10 +408,10 @@
                         <li data-t="deck.mod">Subscribe to the mod in the Workshop, or join a server that runs it. Get into a vehicle, and the keys change. As long as a window of the game is open, like the welcome message of a server, the keys do nothing: close it first.</li>
                     </ul>
                     <dl>
-                        <dt data-t="needs">Needs</dt><dd data-t="deck.needs">Stream Deck (15 keys or XL) and the plugin</dd>
-                                                <dt data-t="server">Multiplayer</dt><dd data-t="sight.server">the server has to run it</dd>
-                        <dt data-t="get">Download</dt><dd><a href="https://reforger.armaplatform.com/workshop/6469A303B934F000" rel="noopener">Arma Reforger Workshop</a> <span data-t="sight.test">(test version)</span></dd>
-                        <dt data-t="plugin">Plugin</dt><dd><a href="/download/VehicleDeck.streamDeckPlugin" download>Windows</a> <span data-t="deck.elgato">for Elgato's app, 7.1 or newer</span><br><a href="/download/VehicleDeck-StreamController.zip" download>Linux</a> <span data-t="deck.controller">for StreamController (both 0.1.3, test versions)</span></dd>
+                        <dt data-t="needs">Needs</dt><dd data-t="deck.needs">Stream Deck (15 keys or XL), the mod and the plugin</dd>
+                                                <dt data-t="server">Multiplayer</dt><dd data-t="deck.server">the server has to run the mod</dd>
+                        <dt data-t="deck.get">Mod</dt><dd><a href="https://reforger.armaplatform.com/workshop/6469A303B934F000" rel="noopener">Arma Reforger Workshop</a> <span data-t="sight.test">(test version)</span></dd>
+                        <dt data-t="plugin">Plugin</dt><dd><a href="/download/VehicleDeck.streamDeckPlugin" download>Windows</a> <span data-t="deck.elgato">for Elgato's app, 7.1 or newer</span><br><a href="/download/VehicleDeck-StreamController.zip" download>Linux</a> <span data-t="deck.controller">for StreamController (both plugins 0.1.4, test versions)</span></dd>
                     </dl>
                 </div>
             </article>

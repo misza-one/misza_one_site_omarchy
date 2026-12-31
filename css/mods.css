@@ -253,10 +253,10 @@ body.mods {
 
     .tiles-zil .clip { grid-area: a; }
 
-    /* beside the long text the wide picture of both screens would lose its sides, so all three stand whole, one below the other */
+    /* beside the long text the wide picture of both screens would lose its sides, so all stand whole, one below the other */
     .tiles-ah64 {
         grid-template-columns: minmax(430px, 0.95fr) 1.6fr;
-        grid-template-areas: "text a" "text b" "text c";
+        grid-template-areas: "text a" "text d" "text b" "text c";
     }
 
     .tiles-ah64 .shot-open {
@@ -264,7 +264,8 @@ body.mods {
         aspect-ratio: 16 / 9;
     }
 
-    .tiles-ah64 .shot-a .shot-open { aspect-ratio: 25 / 12; }
+    .tiles-ah64 .shot-a .shot-open,
+    .tiles-ah64 .shot-d .shot-open { aspect-ratio: 25 / 12; }
 
     .tiles-ah64 .readme-body {
         position: sticky;
@@ -322,8 +323,8 @@ body.mods {
 @media (min-width: 1400px) {
     .tiles-ah64 {
         grid-template-columns: minmax(430px, 0.95fr) 1fr 1fr;
-        grid-template-areas: "text a a" "text b c";
-        grid-template-rows: minmax(31vw, 1.6fr) minmax(18vw, 1fr);
+        grid-template-areas: "text a a" "text b c" "text d d";
+        grid-template-rows: minmax(31vw, 1.6fr) minmax(18vw, 1fr) minmax(31vw, 1.6fr);
     }
 
     .tiles-ah64 .shot .shot-open {
@@ -768,6 +769,7 @@ body.mods {
     .tiles-sight > .clip-f,
     .tiles-ah64 > .readme,
     .tiles-ah64 > .shot-a,
+    .tiles-ah64 > .shot-d,
     .space-trailer .tiles > .readme,
     .space-trailer .tiles > .clip,
     .space-trailer .tiles > .shot-a {
