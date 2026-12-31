@@ -91,7 +91,8 @@
                             <li data-t="sight.1">Fire lock: hold the trigger, and the weapon waits until the shot would hit.</li>
                             <li data-t="sight.2">Ka-52: radar, moving map, nose camera with thermal view, defence and systems pages on the cockpit screens.</li>
                             <li data-t="sight.5">Ka-52: when a missile comes, the defence page opens by itself. A tone and a Russian voice tell you from where, and which missile it is. They also warn you when the radar of my air defence mods has found you.</li>
-                            <li data-t="sight.3">Pilot and gunner share the radar and their marks, and each has a target of their own.</li>
+                            <li data-t="sight.7">AH-64D: weapons, warnings, radar and map on the pilot's two screens, with an English voice.</li>
+                            <li data-t="sight.3">In the Ka-52 pilot and gunner share the radar and their marks, and each has a target of their own.</li>
                             <li data-t="sight.4">The gunner's cannon sets range and lead by itself.</li>
                             <li data-t="sight.6">Above 1080p the gunner's camera is drawn at half resolution for as long as a strong zoom costs too many frames.</li>
                         </ul>
@@ -100,9 +101,9 @@
                             <dt data-t="server">Multiplayer</dt><dd data-t="sight.server">the server has to run it</dd>
                             <dt data-t="get">Download</dt><dd><a href="https://reforger.armaplatform.com/workshop/6469A303B9334678" rel="noopener">Arma Reforger Workshop</a> <span data-t="sight.test">(test version)</span></dd>
                             <dt data-t="source">Source code</dt><dd><a href="https://github.com/misza-one/miszacopter-mods" rel="noopener">GitHub</a></dd>
-                            <dt data-t="voice">Voice</dt><dd><span data-t="voice.made">synthetic, made with</span> <a href="https://github.com/bgub/pokka" rel="noopener">Pokka</a>; <span data-t="voice.preset">its pattern is from</span> <a href="https://huggingface.co/datasets/google/fleurs-r" rel="noopener">FLEURS-R</a><span data-t="voice.by"> by Min Ma et al. (Google)</span>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>, <span data-t="voice.changed">modified</span></dd>
+                            <dt data-t="voice">Voice</dt><dd><span data-t="voice.made">synthetic, made with</span> <a href="https://github.com/bgub/pokka" rel="noopener">Pokka</a><span data-t="voice.preset">. Ka-52: after a voice of</span> <a href="https://huggingface.co/datasets/google/fleurs-r" rel="noopener">FLEURS-R</a><span data-t="voice.by"> by Min Ma et al. (Google)</span><span data-t="voice.ah">. AH-64D: after a voice of the</span> <a href="https://doi.org/10.7488/ds/2645" rel="noopener">CSTR VCTK Corpus</a><span data-t="voice.ahBy"> by Christophe Veaux et al. (University of Edinburgh). Both</span> <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>, <span data-t="voice.changed">modified</span></dd>
                         </dl>
-                        <p class="quiet" data-t="sight.note">The displays follow photos, films and manuals. Where I found no source, as for the radar page, the look is my own. The missile warning follows a recording that is said to be from a real Ka-52. The warning of a radar, and every missile name but Stinger, are my addition.</p>
+                        <p class="quiet" data-t="sight.note">The displays follow photos, films and manuals. Where I found no source, as for the radar page of the Ka-52, the look is my own. The missile warning follows a recording that is said to be from a real Ka-52. The warning of a radar, and every missile name but Stinger, are my addition.</p>
                     </div>
                 </article>
                 <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.screens">Ka-52: radar with marked targets, systems, nose camera</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ka52-screens.webp" width="2000" height="959" alt="" loading="lazy"></button></figure>
@@ -114,6 +115,27 @@
                 <figure class="window shot shot-b"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.mi24">Mi-24: cross and range arc on the glass</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/mi24-sight.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
                 <figure class="window shot shot-c"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ah64">AH-64D: aiming cross in front of the eye</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-sight.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
                 <figure class="window shot shot-d"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.gunner">Ka-52 gunner: target held by the camera</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ka52-gunner.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+            </div>
+            <div class="tiles tiles-ah64" id="ah-64">
+                <article class="window readme">
+                    <div class="window-titlebar"><span class="window-title">~/mods/miszacopter-mods/ah-64d</span></div>
+                    <div class="readme-body">
+                        <h3 data-t="ah.title">AH-64D: four pages for the pilot</h3>
+                        <p data-t="ah.text">The two screens in front of the pilot work, with the pages of the real AH-64D: weapons, warnings, radar and map. They come on with the engines.</p>
+                        <ul>
+                            <li data-t="ah.1">WPN: what hangs under the wings, how much of it is left, how many rockets leave at once, and the fire lock.</li>
+                            <li data-t="ah.2">ASE: which radars follow you, and where a missile comes from. The left screen turns to this page by itself, and back again.</li>
+                            <li data-t="ah.3">FCR: the radar looks 90 degrees ahead, 2, 4 or 8 km far, and tells wheels, tracks, air defence and helicopters apart. It sits in the dome above the rotor: stay behind a hill and let only the dome look over it.</li>
+                            <li data-t="ah.4">TSD: a map with your nose always up. What you have marked gets a number, and a launcher marked as hostile a red ring of 6 km, as far as it reaches.</li>
+                            <li data-t="ah.5">An English voice says “Radar tracking” when a radar of my air defence mods has found you, “Radar launch” when the battery fires, and “Missile, missile” with the hour, if the direction is known.</li>
+                            <li data-t="ah.6">The keys are those of the Ka-52, below: NUM 7 and NUM 9 change the pages, NUM 0 looks straight at the screens.</li>
+                        </ul>
+                        <p class="quiet" data-t="ah.note">The pages follow a guide to a flight simulator, not a military manual. My additions: the red arc with MISSILE, the number of flares, the ranges of 2 and 4 km, the memory and the colours of the radar, and what the map takes from the soldier's map. So far only the pilot has these pages, the gunner keeps the screens of WCS. Without the dome there is no radar.</p>
+                    </div>
+                </article>
+                <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ahScreens">AH-64D: radar with marked targets, and the map</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-screens.webp" width="2000" height="960" alt="" loading="lazy"></button></figure>
+                <figure class="window shot shot-b"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ahAse">AH-64D: a missile comes</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-ase.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+                <figure class="window shot shot-c"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ahCockpit">AH-64D: the pilot's cockpit</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-cockpit.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
             </div>
             <div class="window readme howto" id="ka-52">
                 <div class="window-titlebar"><span class="window-title">~/mods/miszacopter-mods/howto</span></div>
@@ -438,6 +460,7 @@
         <div class="foot-words">
             <p data-t="foot">Unofficial work, not affiliated with Bohemia Interactive, the WCS team or Elgato. The helicopters in the pictures come from the WCS mods.</p>
             <p><span data-t="credit.made">Voice warnings of the Ka-52, in the mod and in the films: synthetic speech, made with</span> <a href="https://github.com/bgub/pokka" rel="noopener">Pokka</a><span data-t="credit.after"> (Apache 2.0) after a voice of</span> <a href="https://huggingface.co/datasets/google/fleurs-r" rel="noopener">FLEURS-R</a><span data-t="credit.by"> by Min Ma, Yuma Koizumi, Shigeki Karita, Heiga Zen, Jason Riesa, Haruko Ishikawa and Michiel Bacchiani (Google), licensed under</span> <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a><span data-t="credit.changed">, modified.</span></p>
+            <p><span data-t="ahcredit.made">Voice warnings of the AH-64D: synthetic speech, made with</span> <a href="https://github.com/bgub/pokka" rel="noopener">Pokka</a><span data-t="ahcredit.after"> (Apache 2.0) after a voice of the</span> <a href="https://doi.org/10.7488/ds/2645" rel="noopener">CSTR VCTK Corpus</a><span data-t="ahcredit.by"> by Christophe Veaux, Junichi Yamagishi and Kirsten MacDonald (University of Edinburgh), © 2019, licensed under</span> <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a><span data-t="ahcredit.changed">. The recordings were modified: cleaned by Kyutai, turned into a synthetic voice, filtered like an intercom.</span></p>
         </div>
         <p class="foot-links" id="footLinks"></p>
     </footer>

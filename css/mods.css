@@ -253,6 +253,28 @@ body.mods {
 
     .tiles-zil .clip { grid-area: a; }
 
+    /* beside the long text the wide picture of both screens would lose its sides, so all three stand whole, one below the other */
+    .tiles-ah64 {
+        grid-template-columns: minmax(430px, 0.95fr) 1.6fr;
+        grid-template-areas: "text a" "text b" "text c";
+    }
+
+    .tiles-ah64 .shot-open {
+        flex: 1 0 auto;
+        aspect-ratio: 16 / 9;
+    }
+
+    .tiles-ah64 .shot-a .shot-open { aspect-ratio: 25 / 12; }
+
+    .tiles-ah64 .readme-body {
+        position: sticky;
+        top: var(--bar);
+    }
+
+    .mods .tiles-ah64 .readme {
+        overflow: visible;
+    }
+
     .clips {
         grid-template-columns: 1fr 1fr;
     }
@@ -295,6 +317,19 @@ body.mods {
     .shot-h { grid-area: h; }
     .clip-f { grid-area: f; }
     .clip-g { grid-area: g; }
+}
+
+@media (min-width: 1400px) {
+    .tiles-ah64 {
+        grid-template-columns: minmax(430px, 0.95fr) 1fr 1fr;
+        grid-template-areas: "text a a" "text b c";
+        grid-template-rows: minmax(31vw, 1.6fr) minmax(18vw, 1fr);
+    }
+
+    .tiles-ah64 .shot .shot-open {
+        flex: 1;
+        aspect-ratio: auto;
+    }
 }
 
 @media (min-width: 1800px) {
@@ -719,6 +754,7 @@ body.mods {
     }
 
     .tiles-sight,
+    .tiles-ah64,
     .space-air,
     .space-trailer .tiles {
         grid-template-columns: 1fr 1fr;
@@ -730,6 +766,8 @@ body.mods {
     .tiles-sight > .readme,
     .tiles-sight > .shot-a,
     .tiles-sight > .clip-f,
+    .tiles-ah64 > .readme,
+    .tiles-ah64 > .shot-a,
     .space-trailer .tiles > .readme,
     .space-trailer .tiles > .clip,
     .space-trailer .tiles > .shot-a {
