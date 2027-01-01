@@ -91,7 +91,8 @@
                             <li data-t="sight.1">Fire lock: hold the trigger, and the weapon waits until the shot would hit.</li>
                             <li data-t="sight.2">Ka-52: radar, moving map, nose camera with thermal view, defence and systems pages on the cockpit screens.</li>
                             <li data-t="sight.5">Ka-52: when a missile comes, the defence page opens by itself. A tone and a Russian voice tell you from where, and which missile it is. They also warn you when the radar of my air defence mods has found you.</li>
-                            <li data-t="sight.7">AH-64D: weapons, warnings, radar and map on the screens of pilot and gunner, a display in the pilot's helmet, and an English voice.</li>
+                            <li data-t="sight.7">AH-64D: weapons, warnings, radar and map on the screens of pilot and gunner, a display in the helmet of each, the pilot's with a thermal picture for the night, and an English voice.</li>
+                            <li data-t="sight.8">The heat pictures on the screens of the Ka-52 and the AH-64D stay steady, and their greys follow the sun and the clouds, so that vehicles stand out by day, at night and in the rain.</li>
                             <li data-t="sight.3">Pilot and gunner share the radar and their marks, and each has a target of their own.</li>
                             <li data-t="sight.4">The gunner's cannon sets range and lead by itself.</li>
                             <li data-t="sight.6">Above 1080p the gunner's camera is drawn at half resolution for as long as a strong zoom costs too many frames.</li>
@@ -106,7 +107,7 @@
                         <p class="quiet" data-t="sight.note">The displays follow photos, films and manuals. Where I found no source, as for the radar page of the Ka-52, the look is my own. The missile warning follows a recording that is said to be from a real Ka-52. The warning of a radar, and every missile name but Stinger, are my addition.</p>
                     </div>
                 </article>
-                <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.screens">Ka-52: radar with marked targets, systems, nose camera</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ka52-screens.webp" width="2000" height="959" alt="" loading="lazy"></button></figure>
+                <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.screens">Ka-52: radar with marked targets, systems, nose camera with its heat picture</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ka52-screens.webp" width="2000" height="959" alt="" loading="lazy"></button></figure>
                 <figure class="window clip clip-f"><figcaption class="window-titlebar"><span class="window-title" id="ka52-warning-title" data-t="clip.warning">Ka-52, with sound: a radar has found it, then a missile comes</span></figcaption><video controls playsinline preload="none" poster="/img/mods/ka52-warning.webp" width="1920" height="1080" aria-labelledby="ka52-warning-title">
                     <source src="/video/ka52-warning.webm" type='video/webm; codecs="av01.0.08M.10, opus"'>
                     <source src="/video/ka52-warning.mp4" type="video/mp4">
@@ -120,7 +121,7 @@
                 <article class="window readme">
                     <div class="window-titlebar"><span class="window-title">~/mods/miszacopter-mods/ah-64d</span></div>
                     <div class="readme-body">
-                        <h3 data-t="ah.title">AH-64D: screens for the pilot and the gunner</h3>
+                        <h3 data-t="ah.title">AH-64D: screens and helmet displays for both seats</h3>
                         <p data-t="ah.text">The two screens in front of the pilot and the three in front of the gunner work, with the pages of the real AH-64D. They come on with the engines, and each page of your seat can stand on any of its screens.</p>
                         <ul>
                             <li data-t="ah.1">WPN: what hangs under the wings, how much of it is left, how many rockets leave at once, and the fire lock.</li>
@@ -128,18 +129,42 @@
                             <li data-t="ah.3">FCR: the radar looks 90 degrees ahead, 2, 4 or 8 km far, and tells wheels, tracks, air defence and helicopters apart. It sits in the dome above the rotor: stay behind a hill and let only the dome look over it.</li>
                             <li data-t="ah.4">TSD: a map with your nose always up. What you have marked gets a number, and a launcher marked as hostile a red ring of 6 km, as far as it reaches.</li>
                             <li data-t="ah.7">TADS: the gunner sees the picture of the sight between the grips, without leaving the cockpit: heat or television, with the distance of the laser. Shift + C turns it to the next target of the radar.</li>
+                            <li data-t="ah.10">VIDEO: the pilot sees the picture of the gunner's sight on either screen, with a zoom of their own. While nobody sits at the sight, the pilot moves the picture.</li>
                             <li data-t="ah.8">FLT: an artificial horizon with heading, speed, heights, climb and slip, for when you cannot see the ground.</li>
                             <li data-t="ah.9">With a pilot's helmet on, the pilot sees heading, speed and height, where the helicopter is really going, the target, and a tall I where the rockets will land. The picture follows your speed: an artificial horizon in fast flight, near the hover a line that shows where you drift and how fast.</li>
+                            <li data-t="ah.11">For the night, Shift + N lays the picture of a thermal camera on the nose behind these symbols, unless the server forbids it. It turns with your head and fits the world behind it: trees, wires and the ground below the floor. Held, the key makes warm things dark instead of bright.</li>
+                            <li data-t="ah.13">In a pilot's helmet the gunner sees what is where outside: a broken cross stands where the sight looks, an arrow under the heading shows which way the pilot looks (in such a helmet, too), and the place to fly to has its sign. Speed, distance and weapon stand right below, on the middle screen.</li>
+                            <li data-t="ah.12">A place to fly to: Shift + U takes it from your map, first what lies where you look, and a right click on the paper map takes any other. The pilot's helmet and TSD lead there with distance and time, and the whole crew has the same one. Held, the key lets it go.</li>
                             <li data-t="ah.5">An English voice says “Radar tracking” when a radar of my air defence mods has found you, “Radar launch” when the battery fires, and “Missile, missile” with the hour, if the direction is known.</li>
                             <li data-t="ah.6">The keys are those of the Ka-52, below: NUM 7 and NUM 9 change the pages, NUM 5 the one on the gunner's middle screen, NUM 0 looks straight at the screens.</li>
                         </ul>
-                        <p class="quiet" data-t="ah.note">The pages follow a guide to a flight simulator, the helmet a public manual of the AH-64A. My additions: the red arc with MISSILE, the number of flares, the ranges of 2 and 4 km, the memory and the colours of the radar, the yellow corners around the target of the other seat, and what the map takes from the soldier's map. In the real helmet the tall I tells where to steer, and a switch changes the picture. Without the dome there is no radar.</p>
+                        <p class="quiet" data-t="ah.note">The pages follow a guide to a flight simulator, the helmet a public manual of the AH-64A. My additions: the red arc with MISSILE, the number of flares, the ranges of 2 and 4 km, the memory and the colours of the radar, the yellow corners around the target of the other seat, the key that chooses the place to fly to, and what the map takes from the soldier's map. In the real helmet the tall I tells where to steer, and a switch changes the picture. The real gunner has more in the helmet than mine: the picture of the pilot or that of the sight. Without the dome there is no radar. VIDEO and the thermal picture in the helmet cost frames: 66 a second instead of 75 with one of them, 60 with both (4K, at night, low over a town). So both begin switched off. When your head turns further than the camera can, the picture goes out; the real camera would stop there.</p>
                     </div>
                 </article>
                 <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ahScreens">AH-64D: radar with marked targets, and the map</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-screens.webp" width="2000" height="960" alt="" loading="lazy"></button></figure>
                 <figure class="window shot shot-b"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ahAse">AH-64D: a missile comes</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-ase.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
-                <figure class="window shot shot-c"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ahCockpit">AH-64D: the pilot's cockpit</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-cockpit.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+                <figure class="window shot shot-c"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ahCockpit">AH-64D: the way to the point W02</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-cockpit.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
                 <figure class="window shot shot-d"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ahGunner">AH-64D: the gunner's three screens</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-gunner.webp" width="2000" height="960" alt="" loading="lazy"></button></figure>
+                <figure class="window shot shot-g"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ahGhelm">AH-64D, gunner: the broken cross shows where the sight looks</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-ghelmet.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+                <figure class="window shot shot-n"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ahNight">AH-64D at night: thermal picture in the helmet</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-night.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
+            </div>
+            <div class="tiles tiles-helmet" id="ah-64-helmet">
+                <article class="window readme howto">
+                    <div class="window-titlebar"><span class="window-title">~/mods/ah-64d/helmet</span></div>
+                    <div class="readme-body">
+                        <h3 data-t="ahhow.title">Step by step: the pilot's helmet</h3>
+                        <p data-t="ahhow.text">The displays in the helmet only work with a pilot's helmet. Two of them, SPH-4, lie ready in the trunk of every AH-64D, one for each seat. You change helmets without getting out:</p>
+                        <ol>
+                            <li><kbd>Tab</kbd> <span data-t="ahhow.1">opens the inventory, with the trunk of the helicopter beside it</span></li>
+                            <li><kbd data-t="key.right">Right mouse button</kbd> <span data-t="ahhow.2">on your own helmet first: it goes into the trunk, with the goggles on it</span></li>
+                            <li><kbd data-t="key.right">Right mouse button</kbd> <span data-t="ahhow.3">on the SPH-4: now you have it on</span></li>
+                            <li><kbd>Tab</kbd> <span data-t="ahhow.4">closes the inventory, and the display is there</span></li>
+                        </ol>
+                        <p class="quiet" data-t="ahhow.back">Back again in the same way: first the SPH-4, then your own helmet. From outside, F at the side of the helicopter opens the trunk. A helmet that is missing there is replaced by itself; whoever runs a server can switch that off in RIS_Server.json. With Misza's Server Rules, American pilots and crews of helicopters begin with an SPH-4.</p>
+                    </div>
+                </article>
+                <figure class="window shot"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ahOwn">Before: your own helmet, two SPH-4 in the trunk</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-trunk-own.webp" width="1280" height="1120" alt="" loading="lazy"></button></figure>
+                <figure class="window shot"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.ahSph">After: the SPH-4, your own helmet in the trunk</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/ah64-trunk-sph4.webp" width="1280" height="1120" alt="" loading="lazy"></button></figure>
             </div>
             <div class="window readme howto" id="ka-52">
                 <div class="window-titlebar"><span class="window-title">~/mods/miszacopter-mods/howto</span></div>
@@ -220,6 +245,7 @@
                         <li data-t="air.2">Batteries, 1,500 supplies: radar, store and a launcher that fires by itself, the S-125 with four missiles or the HAWK with three.</li>
                         <li data-t="air.3">Behind hills and woods, and lower than 25 m, the radar does not see you. It also guides the missiles of the batteries: flares do not help against those, a hill does. Every part can be destroyed.</li>
                         <li data-t="air.4">Kills count for the player who built the position.</li>
+                        <li data-t="air.6">What a Game Master places can fight at once: a battery has eight missiles, a post has four and supplies for five more. What players build begins without missiles.</li>
                         <li data-t="air.5">Prices, limits, the use of supplies and each function can be set in a file on the server.</li>
                     </ul>
                     <dl>
@@ -246,6 +272,7 @@
                         <p data-t="trailer.text">The American M1076 with sideboards takes 4,500 supplies, the Soviet SZAP-83053 4,800, about three times as much as the truck in front. Both are my own models, made from manuals, factory drawings and photos. Every Ural-4320 and M923A1 can pull either of them. Up to version 0.9.0 the mod was called Cargo Trailer.</p>
                         <ul>
                             <li data-t="trailer.1">Coupled by hand: open the hook, back up to the drawbar, couple the trailer, then connect the lines for air and lights. Until then its own brakes hold it.</li>
+                            <li data-t="trailer.9">Two of you can work at the same truck and trailer: even when both press F at the lines in the same moment, they are connected afterwards. The same goes for the hook, the support legs and the fifth wheel.</li>
                             <li data-t="trailer.2">A full M1076 weighs 15 t and brakes with the truck: the whole 27 t stop from 62 km/h in 33 m.</li>
                             <li data-t="trailer.3">Both trucks get a stronger engine and a low range, with the levers for it in the cab. The Ural can lock its centre differential, the M923A1 switch its front axle.</li>
                             <li data-t="trailer.8">Off the road the M923A1 soon spins its wheels when only the rear axles pull, as a real one does, and sooner in the rain. Your key for the front axle then shows up beside the icons.</li>
@@ -411,7 +438,7 @@
                         <dt data-t="needs">Needs</dt><dd data-t="deck.needs">Stream Deck (15 keys or XL), the mod and the plugin</dd>
                                                 <dt data-t="server">Multiplayer</dt><dd data-t="deck.server">the server has to run the mod</dd>
                         <dt data-t="deck.get">Mod</dt><dd><a href="https://reforger.armaplatform.com/workshop/6469A303B934F000" rel="noopener">Arma Reforger Workshop</a> <span data-t="sight.test">(test version)</span></dd>
-                        <dt data-t="plugin">Plugin</dt><dd><a href="/download/VehicleDeck.streamDeckPlugin" download>Windows</a> <span data-t="deck.elgato">for Elgato's app, 7.1 or newer</span><br><a href="/download/VehicleDeck-StreamController.zip" download>Linux</a> <span data-t="deck.controller">for StreamController (both plugins 0.1.4, test versions)</span></dd>
+                        <dt data-t="plugin">Plugin</dt><dd><a href="/download/VehicleDeck.streamDeckPlugin" download>Windows</a> <span data-t="deck.elgato">for Elgato's app, 7.1 or newer</span><br><a href="/download/VehicleDeck-StreamController.zip" download>Linux</a> <span data-t="deck.controller">for StreamController (both plugins 0.1.6, test versions)</span></dd>
                     </dl>
                 </div>
             </article>
@@ -422,9 +449,11 @@
                 <div class="window-titlebar"><span class="window-title">~/mods/server-rules</span></div>
                 <div class="readme-body">
                     <h2>Misza's Server Rules</h2>
-                    <p class="lead" data-t="rules.lead">For owners of Conflict servers: prices, vehicle limits and supplies in one file. As long as you change nothing in it, the mod changes nothing.</p>
+                    <p class="lead" data-t="rules.lead">For owners of Conflict servers: prices, vehicle limits and supplies in one file. As delivered the mod does two things, everything else is off until you switch it on.</p>
                     <p data-t="rules.text">The file is written at the first start and explains every line. You switch on what you want. In the chat of an admin, #rules reload reads it again without a restart.</p>
                     <ul>
+                        <li data-t="rules.7">On from the start: players keep their points and their rank until the end of the round, also when the server starts again, as long as it loads its saved round (-loadSessionSave).</li>
+                        <li data-t="rules.8">On from the start: with Miszacopter Mods, American helicopter crews begin in the pilot's helmet that the displays of the AH-64D need, with their goggles in a pouch. Without that mod nothing changes.</li>
                         <li data-t="rules.1">A ready price list with ranks for the vehicles of the game, WCS and RHS. Both sides pay the same for the same kind of vehicle. Your own lines count more.</li>
                         <li data-t="rules.2">How many attack and transport helicopters, tanks, armoured and air defence vehicles a side may have at once. What is destroyed, or empty for 20 minutes, does not count.</li>
                         <li data-t="rules.3">What the main base gets, what the stores on the way hold, how fast they fill up and from how far trucks can load.</li>
@@ -441,7 +470,7 @@
                 </div>
             </article>
             <figure class="window shot shot-a"><figcaption class="window-titlebar"><span class="window-title" data-t="shot.rules">The limit is reached: grey cards with "1 of 1 in use"</span></figcaption><button type="button" class="shot-open"><img src="/img/mods/rules-menu.webp" width="1600" height="900" alt="" loading="lazy"></button></figure>
-            <figure class="window file"><figcaption class="window-titlebar"><span class="window-title" data-t="rules.file">ServerRules.json as delivered: everything is off or as in the scenario</span></figcaption><pre><span>"prices": <b>false</b></span>
+            <figure class="window file"><figcaption class="window-titlebar"><span class="window-title" data-t="rules.file">From ServerRules.json as delivered: two rules are on</span></figcaption><pre><span>"prices": <b>false</b></span>
 <span>"limits": <b>false</b></span>
 <span>"limit_attack": <b>2</b></span>
 <span>"limit_transport": <b>4</b></span>
@@ -449,6 +478,8 @@
 <span>"limit_armour": <b>4</b></span>
 <span>"limit_airdefence": <b>2</b></span>
 <span>"friendlyKillPoints": <b>0</b></span>
+<span>"keepPointsForTheRound": <b>true</b></span>
+<span>"helicopterCrewsWearPilotHelmet": <b>true</b></span>
 <span>"soldierMissileLockRange": <b>0</b></span>
 <span>"mainBaseSuppliesPerMinute": <b>-1</b></span>
 <span>"baseRadius": <b>0</b></span>

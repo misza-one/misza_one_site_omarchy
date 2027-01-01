@@ -256,7 +256,7 @@ body.mods {
     /* beside the long text the wide picture of both screens would lose its sides, so all stand whole, one below the other */
     .tiles-ah64 {
         grid-template-columns: minmax(430px, 0.95fr) 1.6fr;
-        grid-template-areas: "text a" "text d" "text b" "text c";
+        grid-template-areas: "text a" "text d" "text g" "text n" "text b" "text c";
     }
 
     .tiles-ah64 .shot-open {
@@ -315,7 +315,9 @@ body.mods {
     .shot-c { grid-area: c; }
     .shot-d { grid-area: d; }
     .shot-e { grid-area: e; }
+    .shot-g { grid-area: g; }
     .shot-h { grid-area: h; }
+    .shot-n { grid-area: n; }
     .clip-f { grid-area: f; }
     .clip-g { grid-area: g; }
 }
@@ -323,8 +325,8 @@ body.mods {
 @media (min-width: 1400px) {
     .tiles-ah64 {
         grid-template-columns: minmax(430px, 0.95fr) 1fr 1fr;
-        grid-template-areas: "text a a" "text b c" "text d d";
-        grid-template-rows: minmax(31vw, 1.6fr) minmax(18vw, 1fr) minmax(31vw, 1.6fr);
+        grid-template-areas: "text a a" "text b c" "text d d" "text g n";
+        grid-template-rows: minmax(31vw, 1.6fr) minmax(18vw, 1fr) minmax(31vw, 1.6fr) minmax(18vw, 1fr);
     }
 
     .tiles-ah64 .shot .shot-open {
@@ -603,6 +605,36 @@ body.mods {
     min-width: 0;
 }
 
+.tiles-helmet .shot-open img {
+    aspect-ratio: 8 / 7;
+    object-position: 35% 50%;
+}
+
+@media (min-width: 640px) {
+    .tiles-helmet {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .mods .tiles-helmet .shot-open {
+        flex: 1 0 auto;
+        aspect-ratio: 8 / 7;
+    }
+
+    .tiles-helmet > .readme {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (min-width: 1400px) {
+    .tiles-helmet {
+        grid-template-columns: minmax(430px, 0.95fr) 1fr 1fr;
+    }
+
+    .tiles-helmet > .readme {
+        grid-column: auto;
+    }
+}
+
 .clip video {
     display: block;
     width: 100%;
@@ -621,17 +653,20 @@ body.mods {
 }
 
 .clip-text p,
-.clip-text li {
+.clip-text li,
+.howto li {
     max-width: 78ch;
     text-wrap: pretty;
 }
 
 /* its steps, with the keys they need */
-.clip-text ol {
+.clip-text ol,
+.howto ol {
     padding-left: 3.4ch;
 }
 
-.clip-text li + li {
+.clip-text li + li,
+.howto li + li {
     margin-top: 5px;
 }
 
@@ -639,11 +674,13 @@ body.mods {
     margin-top: 6px;
 }
 
-.clip-text li::marker {
+.clip-text li::marker,
+.howto li::marker {
     color: var(--accent);
 }
 
-.clip-text kbd {
+.clip-text kbd,
+.howto kbd {
     padding: 1px 6px;
     font: inherit;
     font-size: 13px;
